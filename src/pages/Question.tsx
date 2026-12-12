@@ -7,7 +7,7 @@ import { calculateScore } from '@/utils/scoring';
 import { Question as QuestionType, GameState } from '@/types/game';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import { TVButton } from '@/components/TVButton';
-import { ArrowUp, ArrowDown, ArrowLeft, ArrowRight } from 'lucide-react';
+import { ArrowUp, ArrowDown, ArrowLeft, ArrowRight, Check, X } from 'lucide-react';
 import { audioManager } from '@/utils/audioManager';
 import { ANSWER_REVEAL_MS, remainingReveal, canAcceptAnswer } from '@/utils/gameSession';
 
@@ -16,6 +16,13 @@ const QUESTION_POOL_SIZE = 30; // fetched up front so we never run out
 const FEEDBACK_DELAY = ANSWER_REVEAL_MS;
 
 type AnswerDirection = 0 | 1 | 2 | 3 | null;
+
+const DPAD_ARROWS = [
+  { index: 0, Icon: ArrowUp, position: 'left-1/2 top-0 -translate-x-1/2 rounded-t-lg' },
+  { index: 1, Icon: ArrowLeft, position: 'left-0 top-1/2 -translate-y-1/2 rounded-l-lg' },
+  { index: 3, Icon: ArrowRight, position: 'right-0 top-1/2 -translate-y-1/2 rounded-r-lg' },
+  { index: 2, Icon: ArrowDown, position: 'bottom-0 left-1/2 -translate-x-1/2 rounded-b-lg' },
+] as const;
 
 const Question = () => {
   const navigate = useNavigate();
@@ -393,7 +400,7 @@ const Question = () => {
             <TimerBar timeRemaining={timeRemaining} maxTime={ROUND_TIME} />
           </div>
           <div className="relative shrink-0">
-            <span className="text-2xl font-bold tabular-nums text-foreground">
+            <span key={score} className="score-bump inline-block text-2xl font-bold tabular-nums text-foreground">
               {score.toLocaleString()}
             </span>
             {scorePopup && (
@@ -411,16 +418,13 @@ const Question = () => {
         </div>
 
         <div className="mb-2 flex items-center justify-center gap-6 text-base">
-          <span className="text-primary">{currentQuestion.category}</span>
-          {streak >= 2 && !streakLostFlash && (
-            <span className="text-warning font-bold">🔥 {streak} streak</span>
-          )}
+          <span key={currentQuestion.id} className="question-enter text-primary">{currentQuestion.category}</span>
           {streakLostFlash && (
             <span className="font-bold text-destructive animate-fade-in">💔 Streak lost</span>
           )}
         </div>
 
-        <h1 className="question-title text-center font-semibold leading-tight">
+        <h1 key={currentQuestion.id} className="question-title question-enter text-center font-semibold leading-tight">
           {currentQuestion.text}
         </h1>
 
@@ -429,7 +433,7 @@ const Question = () => {
             key={currentQuestion.id}
             className="answer-grid"
           >
-            <div className="answer-vertical col-span-3 text-center">
+            <div className="answer-vertical answer-enter answer-enter-0 col-span-3 text-center">
               <AnswerChoice
                 letter="A"
                 text={currentQuestion.choices[0]}
@@ -446,7 +450,7 @@ const Question = () => {
               />
             </div>
 
-            <div className="answer-horizontal answer-left text-right">
+            <div className="answer-horizontal answer-left answer-enter answer-enter-1 text-right">
               <AnswerChoice
                 letter="B"
                 text={currentQuestion.choices[1]}
@@ -464,24 +468,38 @@ const Question = () => {
             </div>
 
             <div className="dpad-anchor flex shrink-0 items-center justify-center">
-              <div className="relative h-full w-full opacity-70">
-                <div className="absolute left-1/2 top-0 grid h-10 w-10 -translate-x-1/2 place-items-center rounded-t-lg border-2 border-foreground/50 bg-background/20">
-                  <ArrowUp className="h-5 w-5 shrink-0" />
+              <div className="relative h-full w-full">
+                {DPAD_ARROWS.map(({ index, Icon, position }) => {
+                  const chosen = feedbackState !== null && selectedAnswer === index;
+                  const isAnswer = feedbackState !== null && index === currentQuestion.correctIndex;
+                  return (
+                    <div
+                      key={index}
+                      data-arrow-state={chosen ? feedbackState : isAnswer ? 'answer' : undefined}
+                      className={`dpad-arrow absolute grid h-10 w-10 place-items-center border-2 ${position} ${
+                        chosen && feedbackState === 'correct' ? 'border-success bg-success text-success-foreground'
+                        : chosen ? 'border-destructive bg-destructive text-destructive-foreground'
+                        : isAnswer ? 'border-success text-success'
+                        : 'border-foreground/35 bg-background/20 text-foreground/70'
+                      }`}
+                    >
+                      <span key={chosen ? 'result' : 'idle'} className={chosen ? 'dpad-pop grid place-items-center' : 'grid place-items-center'}>
+                        {chosen ? (feedbackState === 'correct' ? <Check className="h-5 w-5 shrink-0" /> : <X className="h-5 w-5 shrink-0" />) : <Icon className="h-5 w-5 shrink-0" />}
+                      </span>
+                    </div>
+                  );
+                })}
+                <div className="absolute left-1/2 top-1/2 grid h-10 w-10 -translate-x-1/2 -translate-y-1/2 place-items-center">
+                  {streak >= 2 ? (
+                    <span key={streak} className="streak-badge" aria-label={`${streak} in a row`}>{streak}</span>
+                  ) : (
+                    <span className="h-6 w-6 rounded-full bg-background/30" />
+                  )}
                 </div>
-                <div className="absolute left-0 top-1/2 grid h-10 w-10 -translate-y-1/2 place-items-center rounded-l-lg border-2 border-foreground/50 bg-background/20">
-                  <ArrowLeft className="h-5 w-5 shrink-0" />
-                </div>
-                <div className="absolute right-0 top-1/2 grid h-10 w-10 -translate-y-1/2 place-items-center rounded-r-lg border-2 border-foreground/50 bg-background/20">
-                  <ArrowRight className="h-5 w-5 shrink-0" />
-                </div>
-                <div className="absolute bottom-0 left-1/2 grid h-10 w-10 -translate-x-1/2 place-items-center rounded-b-lg border-2 border-foreground/50 bg-background/20">
-                  <ArrowDown className="h-5 w-5 shrink-0" />
-                </div>
-                <div className="absolute left-1/2 top-1/2 h-6 w-6 -translate-x-1/2 -translate-y-1/2 rounded-full bg-background/30" />
               </div>
             </div>
 
-            <div className="answer-horizontal answer-right text-left">
+            <div className="answer-horizontal answer-right answer-enter answer-enter-2 text-left">
               <AnswerChoice
                 letter="D"
                 text={currentQuestion.choices[3]}
@@ -498,7 +516,7 @@ const Question = () => {
               />
             </div>
 
-            <div className="answer-vertical col-span-3 text-center">
+            <div className="answer-vertical answer-enter answer-enter-3 col-span-3 text-center">
               <AnswerChoice
                 letter="C"
                 text={currentQuestion.choices[2]}

@@ -32,12 +32,12 @@ const Home = () => {
   return (
     <div className="home-screen flex h-full w-full flex-col items-center justify-center px-[5%] py-[2%]">
       <div className="text-center">
-        <h1 className="mb-2 text-5xl font-bold tracking-tight">
+        <h1 className="home-title mb-2 text-5xl font-bold tracking-tight">
           <span className="text-primary">
             Smarty Couch
           </span>
         </h1>
-        <p className="mb-12 text-lg text-muted-foreground">
+        <p className="home-tagline mb-12 text-lg text-muted-foreground">
           Train your brain.
         </p>
 
@@ -46,7 +46,7 @@ const Home = () => {
             ref={playButtonRef}
             size="large"
             onClick={handlePlay}
-            className="min-w-[280px]"
+            className="home-play min-w-[280px]"
           >
             Play
           </TVButton>

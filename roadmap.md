@@ -10,7 +10,11 @@
 
 # Question freshness
 - [x] Serve unseen bank questions first, record only questions actually shown, and bring back the longest-ago questions first once the bank is used up.
-- [ ] Grow the reviewed bank beyond 100 questions per difficulty so regular games stay repeat-free for longer. Blocked: needs the user's choice on how new bank questions are written and reviewed.
+- [x] Grow the bank from 100 to 200 questions per difficulty (600 total) and add Geography, Music and Technology categories.
+
+# Fluid motion
+- [x] Add a moving starfield backdrop, eased screen changes, question and answer entrances, D-pad result and streak feedback, score count-up and staggered results.
+- [x] Verify answers, scoring, fixed D-pad, TV/phone fit and reduced motion in real playthroughs.
 
 # Gameplay animation
 - [x] Add answer-selection reactions, correct-answer motion, and shared round-completion celebrations.

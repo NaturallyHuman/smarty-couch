@@ -151,7 +151,7 @@ const RoundIntro = () => {
     <div className="relative flex h-full w-full items-center justify-center px-[5%] py-[3%]">
       {gameState?.currentRound > 1 && <RoundCelebration />}
       <div className={`relative w-full max-w-[85%] text-center ${gameState?.currentRound > 1 ? 'round-message' : 'animate-fade-in'}`}>
-        {error ? <><p role="alert" className="text-2xl text-foreground">Questions couldn't load.</p><div className="progress-tabs mt-6"><TVButton ref={retryRef} onClick={() => { setError(false); preloadedRef.current = null; setRetry(n => n + 1); }}>Retry</TVButton><TVButton variant="secondary" onClick={() => navigate('/')}>Home</TVButton></div></> : <p className="intro-message font-bold leading-tight text-primary">{message}</p>}
+        {error ? <><p role="alert" className="text-2xl text-foreground">Questions couldn't load.</p><div className="progress-tabs mt-6"><TVButton ref={retryRef} onClick={() => { setError(false); preloadedRef.current = null; setRetry(n => n + 1); }}>Retry</TVButton><TVButton variant="secondary" onClick={() => navigate('/')}>Home</TVButton></div></> : <p className="intro-message font-bold leading-tight text-primary" aria-label={message}>{message.split(' ').map((word, index) => <span key={index} aria-hidden="true" className="intro-word" style={{ animationDelay: `${index * 70}ms` }}>{word}{' '}</span>)}</p>}
       </div>
     </div>
   );

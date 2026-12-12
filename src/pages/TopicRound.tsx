@@ -107,6 +107,7 @@ const TopicRound = () => {
         <p role="status" className="intro-message font-bold leading-tight text-primary">
           Writing {TOPIC_QUESTION_COUNT} fresh questions about {cleanTopic(topic)}…
         </p>
+        <div className="writing-dots" aria-hidden="true"><span /><span /><span /></div>
         <p className="topic-hint text-muted-foreground">This can take up to a minute.</p>
         <div className="topic-actions">
           <TVButton variant="secondary" onClick={backToForm}>Cancel</TVButton>

@@ -36,7 +36,7 @@ export const TimerBar = ({ timeRemaining, maxTime }: TimerBarProps) => {
         <div
           className={cn('h-full ease-linear ml-auto', {
             'transition-all duration-1000': animate,
-            'bg-destructive': isLow,
+            'timer-urgent bg-destructive': isLow,
             'bg-primary': !isLow,
           })}
           style={{ width: `${percentage}%` }}

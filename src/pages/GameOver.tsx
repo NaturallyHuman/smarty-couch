@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { useCountUp } from '@/hooks/use-count-up';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { TVButton } from '@/components/TVButton';
 import { GameState } from '@/types/game';
@@ -23,6 +24,7 @@ const GameOver = () => {
   const [newlyUnlocked, setNewlyUnlocked] = useState<string[]>([]);
   const [saved, setSaved] = useState(true);
   const [view, setView] = useState<'final' | 'scores' | 'ranks'>('final');
+  const shownScore = useCountUp(player?.totalScore ?? 0);
 
   useEffect(() => {
     if (!player) { navigate('/'); return; }
@@ -56,7 +58,7 @@ const GameOver = () => {
     <div className={`final-content relative z-10 w-full text-center ${view !== 'final' ? 'progress-content' : ''}`}>
       {view === 'final' ? <>
         <h1 className="final-eyebrow text-muted-foreground font-bold">Final Score</h1>
-        <div className="final-number round-message text-primary font-bold tabular-nums">{score.toLocaleString()}</div>
+        <div className="final-number round-message text-primary font-bold tabular-nums" aria-label={score.toLocaleString()}>{shownScore.toLocaleString()}</div>
         <p className="final-tier font-bold">{tier}!</p>
         <div className="final-stats">
           <div><h2>Best streak</h2><p className="stat-value">{player.maxStreak}</p><p className="stat-detail text-warning">{(player.streakBonusTotal || 0).toLocaleString()} bonus points</p></div>
