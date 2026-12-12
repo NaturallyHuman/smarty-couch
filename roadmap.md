@@ -32,6 +32,10 @@
 - [x] Install resources and merge TV launcher declarations automatically after Android sync without replacing local native configuration.
 - [x] Verify native resource installation, manifest preservation and repeat-sync behavior (four passing tests with real hosted PNGs).
 
+# Selected security fixes
+- [x] Reject passwords found in known public leaks.
+- [x] Replace unrestricted public question-table reads with limited server-side round selection and verify normal play.
+
 # Design consultation refinements
 - [x] Apply locally bundled heading/body fonts and distinct view, track, and focus styling.
 - [x] Refine final-score alignment, rank summary hierarchy, and compact history timing notes without changing gameplay rules.

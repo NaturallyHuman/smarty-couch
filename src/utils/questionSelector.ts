@@ -1,6 +1,6 @@
 import { Question } from '@/types/game';
 import { supabase } from '@/integrations/supabase/client';
-import { orderByFreshness, rememberSeen, shuffled } from '@/utils/questionFreshness';
+import { rememberSeen, shuffled } from '@/utils/questionFreshness';
 
 const USED_QUESTIONS_KEY = 'trivia_used_question_ids';
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -40,24 +40,31 @@ export const selectQuestions = async (
 ): Promise<Question[]> => {
   const difficulty = getDifficultyForRound(round);
 
-  const { data, error } = await supabase
-    .from('questions')
-    .select('*')
-    .eq('difficulty', difficulty);
+  const { data, error } = await supabase.functions.invoke('fetch-trivia', {
+    body: {
+      difficulty,
+      count,
+      excludeIds,
+      seenIds: getSeenQuestionIds(),
+    },
+  });
 
   if (error) {
     console.error('Error fetching questions:', error);
     throw error;
   }
 
-  const inThisGame = new Set(excludeIds);
-  const pool = (data || []).filter((q) => !inThisGame.has(q.id));
-  if (pool.length === 0) {
+  const picked = (data as { questions?: Array<{
+    id: string;
+    category: string;
+    difficulty: string;
+    text: string;
+    choices: string[];
+    correct_index: number;
+  }> } | null)?.questions || [];
+  if (picked.length === 0) {
     throw new Error('No questions available');
   }
-
-  // Unseen questions first; once the bank runs dry, the longest-ago ones return first.
-  const picked = orderByFreshness(pool, getSeenQuestionIds()).slice(0, count);
 
   return picked.map((q) => {
     const correctAnswer = q.choices[q.correct_index];
