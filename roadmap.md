@@ -1,3 +1,9 @@
+# Replay experience
+- [x] Add accurate saved-target comparisons and safe score-save retry.
+- [x] Add one-use direct topic replay with cancellation and request ownership.
+- [x] Promote targets on Home/results and move details into Progress.
+- [x] Verify 58 regression tests, replay/error races, long-category TV/phone layouts, and one real ten-question AI replay scoring 4,950.
+
 # QA
 - [x] Test topic completion, scoring, ranks, history, and replay (4,950-point topic run; two shortened bank games verify previous scores and three difficulty levels).
 - [x] Test pause/quit, loading failures, retry, cancellation, direct-link recovery, and failed-score save retry.

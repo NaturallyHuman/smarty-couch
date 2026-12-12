@@ -2,10 +2,13 @@ import { useNavigate } from 'react-router-dom';
 import { TVButton } from '@/components/TVButton';
 import { useEffect, useRef } from 'react';
 import { createGame } from '@/utils/gameSession';
+import { loadLifetimeStats } from '@/utils/lifetimeStats';
+import { hasSavedScore } from '@/utils/replaySummary';
 
 const Home = () => {
   const navigate = useNavigate();
   const playButtonRef = useRef<HTMLButtonElement>(null);
+  const stats = loadLifetimeStats();
 
   useEffect(() => {
     playButtonRef.current?.focus();
@@ -37,9 +40,13 @@ const Home = () => {
             Smarty Couch
           </span>
         </h1>
-        <p className="home-tagline mb-12 text-lg text-muted-foreground">
+        {hasSavedScore(stats) ? <div className="home-target home-tagline">
+          <p className="target-label text-muted-foreground">Score to beat</p>
+          <p className="home-target-number text-foreground font-bold tabular-nums">{stats.highestScore.toLocaleString()}</p>
+          <p className="target-caption text-muted-foreground">Best on this device</p>
+        </div> : <p className="home-tagline mb-12 text-lg text-muted-foreground">
           Train your brain.
-        </p>
+        </p>}
 
         <div className="home-actions flex flex-col items-center gap-5">
           <TVButton

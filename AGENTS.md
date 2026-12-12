@@ -16,3 +16,6 @@
 - Import public trivia through standalone data writes with normalized-text duplicate checks; preserve source/license provenance privately and show attribution in the app without exposing the full bank.
 - Keep source credits reachable as a focusable scroll region in the remote-navigation order so all attribution remains readable on small screens.
 - Restore focus when topic-round status changes and handle pause-menu arrows inside the dialog so D-pad navigation never falls through to gameplay.
+- Keep replay comparisons separate from durable device targets and capture pre-record snapshots by game ID; idempotent save retries reload current aggregates so newer games cannot be overwritten.
+- Authorize automatic topic replay with an atomically consumed in-memory capability and synchronous request ownership; every asynchronous continuation must reject cancelled or superseded attempts.
+- Keep final results focused on score/target/replay and detailed round statistics within Progress so phone and TV-safe stages remain readable without changing gameplay geometry.

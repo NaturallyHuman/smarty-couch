@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { TVButton } from '@/components/TVButton';
 import { supabase } from '@/integrations/supabase/client';
@@ -6,6 +6,7 @@ import {
   TOPIC_MAX_LENGTH, TOPIC_QUESTION_COUNT, TopicDifficulty,
   askedOnTopic, cleanTopic, createTopicGame, isValidTopic, rememberTopicQuestions, toPlayableQuestions,
 } from '@/utils/topicRound';
+import { takeTopicReplay, TopicRequestGate, validateTopicReplay, type TopicReplay } from '@/utils/topicReplay';
 
 const SUGGESTIONS = ['Space', '90s movies', 'Video games', 'Ancient Rome', 'Dinosaurs', 'World capitals'];
 const DIFFICULTIES: { value: TopicDifficulty; label: string }[] = [
@@ -24,8 +25,9 @@ type Status = 'form' | 'writing' | 'failed';
 const TopicRound = () => {
   const navigate = useNavigate();
   const location = useLocation();
-  const [topic, setTopic] = useState<string>(location.state?.topic || '');
-  const [difficulty, setDifficulty] = useState<TopicDifficulty>(location.state?.difficulty || 'medium');
+  const initial = useMemo(() => validateTopicReplay(location.state?.topic, location.state?.difficulty), [location.state?.topic, location.state?.difficulty]);
+  const [topic, setTopic] = useState<string>(initial?.topic || '');
+  const [difficulty, setDifficulty] = useState<TopicDifficulty>(initial?.difficulty || 'medium');
   const [status, setStatus] = useState<Status>('form');
   const [failure, setFailure] = useState(DEFAULT_FAILURE);
   const rootRef = useRef<HTMLDivElement>(null);
@@ -33,50 +35,67 @@ const TopicRound = () => {
   const startRef = useRef<HTMLButtonElement>(null);
   const retryRef = useRef<HTMLButtonElement>(null);
   const cancelRef = useRef<HTMLButtonElement>(null);
-  const requestRef = useRef(0);
+  const gateRef = useRef(new TopicRequestGate());
+  const editRef = useRef(false);
   const ready = isValidTopic(topic);
 
   useEffect(() => {
-    return () => { requestRef.current += 1; };
+    const gate = gateRef.current;
+    return () => { gate.cancel(); };
   }, []);
   useEffect(() => {
     if (status === 'writing') cancelRef.current?.focus();
     else if (status === 'failed') retryRef.current?.focus();
-    else if (location.state?.topic) startRef.current?.focus();
+    else if (initial && !editRef.current) startRef.current?.focus();
     else inputRef.current?.focus();
-  }, [status, location.state?.topic]);
+  }, [status, initial]);
 
-  const start = async () => {
-    const cleaned = cleanTopic(topic);
-    if (!isValidTopic(cleaned) || status === 'writing') return;
-    const request = ++requestRef.current;
+  const start = useCallback(async (supplied?: TopicReplay) => {
+    const payload = supplied || validateTopicReplay(topic, difficulty);
+    if (!payload) return;
+    const gate = gateRef.current;
+    const request = gate.begin();
+    if (request === undefined) return;
     setStatus('writing');
     try {
       const { data, error } = await supabase.functions.invoke('generate-trivia', {
-        body: { topic: cleaned, difficulty, avoid: askedOnTopic(cleaned) },
+        body: { topic: payload.topic, difficulty: payload.difficulty, avoid: askedOnTopic(payload.topic) },
       });
-      if (request !== requestRef.current) return;
+      if (!gate.owns(request)) return;
       if (error) {
         let code = '';
         try { code = (await (error as { context?: Response }).context?.json())?.error || ''; } catch { /* no body */ }
+        if (!gate.owns(request)) return;
         setFailure(FAILURE_COPY[code] || DEFAULT_FAILURE);
         setStatus('failed');
         return;
       }
-      const questions = toPlayableQuestions(data, difficulty);
-      rememberTopicQuestions(cleaned, questions.map((q) => q.text));
+      const questions = toPlayableQuestions(data, payload.difficulty);
+      if (!gate.owns(request)) return;
+      rememberTopicQuestions(payload.topic, questions.map((q) => q.text));
       navigate('/question', {
-        state: { gameState: createTopicGame(cleaned, difficulty), preloadedQuestions: questions },
+        state: { gameState: createTopicGame(payload.topic, payload.difficulty), preloadedQuestions: questions },
       });
     } catch (err) {
+      if (!gate.owns(request)) return;
       console.error('Topic round failed:', err);
-      if (request !== requestRef.current) return;
       setFailure(DEFAULT_FAILURE);
       setStatus('failed');
+    } finally {
+      gate.finish(request);
     }
-  };
+  }, [topic, difficulty, navigate]);
 
-  const backToForm = () => { requestRef.current += 1; setStatus('form'); };
+  useEffect(() => {
+    const token = location.state?.replayToken;
+    if (!token) return;
+    const payload = takeTopicReplay(token);
+    // Replace, do not push: Back/Forward can only return to ordinary setup.
+    navigate('/topic', { replace: true, state: initial ? { topic: initial.topic, difficulty: initial.difficulty } : null });
+    if (payload) void start(payload);
+  }, [location.state?.replayToken, navigate, start, initial]);
+
+  const backToForm = () => { gateRef.current.cancel(); editRef.current = true; setStatus('form'); };
 
   useEffect(() => {
     const handleKey = (event: KeyboardEvent) => {
@@ -123,7 +142,7 @@ const TopicRound = () => {
       <div ref={rootRef} className="topic-screen">
         <p role="alert" className="topic-title text-foreground">{failure}</p>
         <div className="topic-actions">
-          <TVButton ref={retryRef} onClick={start}>Try Again</TVButton>
+          <TVButton ref={retryRef} onClick={() => void start()}>Try Again</TVButton>
           <TVButton variant="secondary" onClick={backToForm}>Change Topic</TVButton>
           <TVButton variant="secondary" onClick={() => navigate('/')}>Home</TVButton>
         </div>
@@ -166,7 +185,7 @@ const TopicRound = () => {
         ))}
       </div>
       <div className="topic-actions">
-        <TVButton ref={startRef} size="large" disabled={!ready} onClick={start} className="disabled:opacity-50">
+        <TVButton ref={startRef} size="large" disabled={!ready} onClick={() => void start()} className="disabled:opacity-50">
           Start Round
         </TVButton>
         <TVButton variant="secondary" size="large" onClick={() => navigate('/')}>Home</TVButton>
