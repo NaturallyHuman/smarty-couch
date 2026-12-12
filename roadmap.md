@@ -1,3 +1,8 @@
+# TV-test design refinements
+- [x] Enlarge compact topic controls and Progress labels/actions while preserving TV geometry.
+- [x] Show the actual topic and difficulty on topic results without adding a replay confirmation.
+- [x] Verify 1280×720/1800 and 390/411px layouts, long topics and scrollable details, visible remote focus, save recovery, and 58 regression tests.
+
 # Replay experience
 - [x] Add accurate saved-target comparisons and safe score-save retry.
 - [x] Add one-use direct topic replay with cancellation and request ownership.

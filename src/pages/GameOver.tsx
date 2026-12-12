@@ -86,7 +86,7 @@ const GameOver = () => {
   };
   return <div ref={contentRef} className="final-screen relative flex h-full w-full flex-col items-center justify-center px-[5%] py-[3%]">
     <RoundCelebration />
-    <div className={`final-content relative z-10 w-full text-center ${view !== 'final' ? 'progress-content' : ''}`}>
+    <div className={`final-content relative z-10 w-full text-center ${view !== 'final' ? 'progress-content' : ''} ${saved === false ? 'result-unsaved' : ''}`}>
       {view === 'final' ? <>
         <h1 className="final-eyebrow text-muted-foreground font-bold">Final Score</h1>
         <div className="final-number round-message text-primary font-bold tabular-nums" aria-label={score.toLocaleString()}>{shownScore.toLocaleString()}</div>
@@ -94,7 +94,10 @@ const GameOver = () => {
         <div className="replay-target">
           {hasSavedScore(durableStats) ? <><p className="target-label text-muted-foreground">Score to beat <strong className="text-foreground tabular-nums">{durableStats.highestScore.toLocaleString()}</strong></p><p className="target-caption text-muted-foreground">Best on this device</p></> : <p className="target-caption text-muted-foreground">No saved score yet</p>}
         </div>
-        {saved && <p className="replay-tier text-muted-foreground">{tier}</p>}
+        <div className="replay-meta">
+          {saved && <p className="replay-tier text-muted-foreground">{tier}</p>}
+          {gameState?.topic && <p className="replay-context text-muted-foreground" aria-label="Replay settings"><span className="replay-topic" title={gameState.topic}>{gameState.topic}</span><span className="replay-difficulty"> · {gameState.topicDifficulty === 'hard' ? 'Hard' : gameState.topicDifficulty === 'easy' ? 'Easy' : 'Medium'}</span></p>}
+        </div>
         {saved && newlyUnlocked.length > 0 && <p role="status" className="unlock-notice text-warning">{newlyUnlocked.length} new {newlyUnlocked.length === 1 ? 'rank' : 'ranks'} unlocked!</p>}
       </> : <>
         <div className="progress-tabs" role="group" aria-label="Progress view">

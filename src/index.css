@@ -68,7 +68,7 @@ All colors MUST be HSL.
 
 body { font-family: var(--font-body); letter-spacing: 0; }
 h1, h2, .final-number, .final-tier, .rank-name, .rank-lifetime-value { font-family: var(--font-heading); letter-spacing: 0; }
-.tv-control:focus-visible { outline: 3px solid hsl(var(--foreground)); outline-offset: 4px; box-shadow: none; }
+.tv-control:focus:focus-visible { outline: 3px solid hsl(var(--foreground)); outline-offset: 4px; box-shadow: none; }
 .view-control { border-radius: 0; border-bottom: 2px solid transparent; }
 .view-control[aria-pressed="true"] { border-bottom-color: hsl(var(--primary)); color: hsl(var(--foreground)); }
 .final-screen .round-celebration { opacity: 0.3; }
@@ -350,10 +350,11 @@ h1, h2, .final-number, .final-tier, .rank-name, .rank-lifetime-value { font-fami
   .topic-title { font-size: 1rem; }
   .topic-hint { font-size: 0.8rem; }
   .topic-input { padding: 0.2rem 0.5rem; font-size: 1rem; }
-  .topic-chips { flex-wrap: nowrap; gap: 0.3rem; }
+  .topic-chips { display: none; }
   .topic-chips .topic-chip { padding: 0.15rem 0.4rem; font-size: 0.7rem; white-space: nowrap; }
   .topic-chips .topic-chip:nth-child(n+4) { display: none; }
-  .topic-screen .tv-control:not(.topic-input):not(.topic-chip) { font-size: 0.8rem; line-height: 1.2; padding: 0.25rem 0.5rem; }
+  .topic-screen .tv-control:not(.topic-input):not(.topic-chip) { min-height: 44px; min-width: 44px; font-size: 0.875rem; line-height: 1.2; padding: 0.35rem 0.65rem; }
+  .topic-input { min-height: 44px; }
   .home-screen h1 { font-size: 2rem; }
   .home-screen p { margin-bottom: 0.75rem; font-size: 0.9rem; }
   .home-screen .home-actions { gap: 0.4rem; }
@@ -443,6 +444,8 @@ h1, h2, .final-number, .final-tier, .rank-name, .rank-lifetime-value { font-fami
 .replay-comparison { font-size: 1.5rem; font-weight: 600; line-height: 1.35; margin: 0.5rem 0 0.9rem; }
 .replay-target strong { margin-left: 0.5rem; font-size: 1.75rem; }
 .replay-tier { font-size: 1rem; margin-top: 0.65rem; }
+.replay-meta { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 0 1rem; }
+.replay-context { font-size: 1rem; margin-top: 0.65rem; max-width: 44ch; overflow-wrap: anywhere; }
 .final-actions { flex-wrap: wrap; }
 .round-stats-view { margin-top: auto; margin-bottom: auto; }
 .round-stats-view > h1 { margin-bottom: 1.5rem; }
@@ -474,12 +477,30 @@ h1, h2, .final-number, .final-tier, .rank-name, .rank-lifetime-value { font-fami
   .target-caption { font-size: 0.6875rem; }
   .replay-target strong { font-size: 1rem; }
   .replay-tier { font-size: 0.75rem; margin-top: 0.2rem; }
+  .replay-meta { flex-wrap: nowrap; gap: 0 0.6rem; }
+  .replay-meta .replay-tier { flex-shrink: 0; }
+  .replay-context { display: flex; min-width: 0; font-size: 0.75rem; line-height: 1.2; margin-top: 0.2rem; max-width: 100%; }
+  .replay-topic { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .replay-difficulty { flex-shrink: 0; white-space: pre; }
+  .final-screen { padding-left: 0; padding-right: 0; }
   .final-content:not(.progress-content) .unlock-notice { font-size: 0.6875rem; }
   .final-content:not(.progress-content) .final-actions { gap: 0.25rem; margin-top: 0.35rem; }
-  .final-content:not(.progress-content) .final-actions button { font-size: 0.875rem; min-height: 40px; padding: 0.3rem 0.375rem; }
+  .final-content:not(.progress-content) .final-actions button { font-size: 0.875rem; min-height: 44px; padding: 0.3rem 0.375rem; }
   .final-content .save-notice { font-size: 0.75rem; line-height: 1.25; margin-top: 0.25rem; }
   .final-content .save-notice button { font-size: 0.75rem; padding: 0.2rem 0.4rem; }
-  .round-stats-view > h1 { font-size: 0.875rem; margin-bottom: 0.4rem; }
-  .round-stats-view .final-stats > div { grid-template-rows: auto minmax(2.2rem, auto) auto; }
-  .round-stats-view .final-stats h2, .round-stats-view .stat-detail { font-size: 0.6875rem; }
+  .result-unsaved:not(.progress-content) .final-eyebrow { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .result-unsaved:not(.progress-content) .final-number { font-size: 2rem; }
+  .result-unsaved .replay-comparison { margin-top: 0; margin-bottom: 0.1rem; line-height: 1.2; }
+  .final-content .save-notice { margin-top: 0; }
+  .final-content .save-notice button { min-height: 44px; }
+  .progress-content { height: 100%; min-height: 0; }
+  .progress-content > .progress-tabs { flex-shrink: 0; }
+  .progress-content > .progress-tabs button, .progress-content .final-actions button { min-height: 44px; font-size: 0.8125rem; padding: 0.3rem 0.375rem; }
+  .progress-content .final-actions { flex-shrink: 0; gap: 0.25rem; }
+  .progress-content > section { min-height: 0; overflow-y: auto; }
+  .round-stats-view > h1 { font-size: 1rem; margin-bottom: 0.25rem; }
+  .round-stats-view .final-stats { gap: 0.35rem; margin-bottom: 0; }
+  .round-stats-view .final-stats > div { grid-template-rows: auto minmax(1.8rem, auto) auto; }
+  .round-stats-view .final-stats h2, .round-stats-view .stat-detail { font-size: 0.8125rem; line-height: 1.2; }
+  .round-stats-view .stat-value, .round-stats-view .stat-category { font-size: 1rem; }
 }
