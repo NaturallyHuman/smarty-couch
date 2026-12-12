@@ -1,3 +1,8 @@
+# Release preflight
+- [x] Resolve the three import review findings and verify live question cleanup (1,155 questions; older question IDs preserved).
+- [x] Run automated checks and desktop, TV, and phone smoke checks (42 tests, clean build, changed-screen lint, real question scoring and remote credits scrolling).
+- [x] Check security before release (basic scan reports no findings; deep code analysis not run).
+
 # Player ranks
 - [x] Add persistent completion, personal-best, and streak rank rules with tests.
 - [x] Show unlocked ranks and next milestones on the final score screen with remote navigation.

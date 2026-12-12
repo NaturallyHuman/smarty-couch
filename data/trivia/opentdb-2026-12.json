@@ -2628,18 +2628,6 @@
     "correct_index": 0
   },
   {
-    "category": "Music",
-    "difficulty": "medium",
-    "text": "Typically, how many keys are on a piano?",
-    "choices": [
-      "88",
-      "24",
-      "12",
-      "96"
-    ],
-    "correct_index": 0
-  },
-  {
     "category": "Theatre",
     "difficulty": "medium",
     "text": "The musical \"Dirty Rotten Scoundrels\" is set in what country?",
@@ -4598,7 +4586,7 @@
   {
     "category": "Music",
     "difficulty": "hard",
-    "text": "The key of sharps does the key of G# minor contain?",
+    "text": "How many sharps are in the key signature of G-sharp minor?",
     "choices": [
       "5",
       "3",
@@ -4904,18 +4892,6 @@
       "2004",
       "1999",
       "1997"
-    ],
-    "correct_index": 0
-  },
-  {
-    "category": "General",
-    "difficulty": "hard",
-    "text": "How many notes are there on a standard grand piano?",
-    "choices": [
-      "88",
-      "98",
-      "108",
-      "78"
     ],
     "correct_index": 0
   },
@@ -5504,18 +5480,6 @@
       "2012",
       "2006",
       "1997"
-    ],
-    "correct_index": 0
-  },
-  {
-    "category": "Science",
-    "difficulty": "hard",
-    "text": "What is the same in Celsius and Fahrenheit?",
-    "choices": [
-      "-40",
-      "32",
-      "-39",
-      "-42"
     ],
     "correct_index": 0
   },
