@@ -1,0 +1,6734 @@
+[
+  {
+    "category": "Animals",
+    "difficulty": "easy",
+    "text": "How many legs do butterflies have?",
+    "choices": [
+      "6",
+      "2",
+      "4",
+      "0"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "easy",
+    "text": "What color is produced by mixing black and white?",
+    "choices": [
+      "Grey",
+      "Black",
+      "Brown",
+      "White"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "easy",
+    "text": "Gwyneth Paltrow has a daughter named...?",
+    "choices": [
+      "Apple",
+      "Lily",
+      "French",
+      "Dakota"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "easy",
+    "text": "How many dots are on a single die?",
+    "choices": [
+      "21",
+      "24",
+      "15",
+      "18"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "easy",
+    "text": "How many Harry Potter books are there?",
+    "choices": [
+      "7",
+      "8",
+      "5",
+      "6"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "easy",
+    "text": "Who was the villain of ''The Lion King''?",
+    "choices": [
+      "Scar",
+      "Fred",
+      "Jafar",
+      "Vada"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "text": "When was Marvel Comics founded?",
+    "choices": [
+      "1939",
+      "1932",
+      "1951",
+      "1936"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "text": "When was the movie 'Con Air' released?",
+    "choices": [
+      "1997",
+      "1985",
+      "1999",
+      "1990"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "easy",
+    "text": "What year did \"Attack on Titan\" first air?",
+    "choices": [
+      "2013",
+      "2014",
+      "2012",
+      "2015"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "easy",
+    "text": "How many strings are there on a cello?",
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "easy",
+    "text": "What is Jean ValJean's first prisoner number?",
+    "choices": [
+      "24601",
+      "9430",
+      "1729",
+      "32769"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "easy",
+    "text": "How many seasons did \"Stargate SG-1\" have?",
+    "choices": [
+      "10",
+      "3",
+      "7",
+      "12"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "easy",
+    "text": "Who is Sonic's sidekick?",
+    "choices": [
+      "Tails",
+      "Shadow",
+      "Amy",
+      "Knuckles"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "text": "How many syllables make up a haiku?",
+    "choices": [
+      "17",
+      "15",
+      "10",
+      "21"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "What is Laos?",
+    "choices": [
+      "Country",
+      "Region",
+      "River",
+      "City"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "easy",
+    "text": "How old was Adolf Hitler when he died?",
+    "choices": [
+      "56",
+      "43",
+      "65",
+      "47"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "easy",
+    "text": "How many heads does Cerberus have?",
+    "choices": [
+      "3",
+      "2",
+      "1",
+      "5"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "easy",
+    "text": "How many people are in the U.S. House of Representatives?",
+    "choices": [
+      "435",
+      "260",
+      "415",
+      "50"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "How many moons does the Earth have?",
+    "choices": [
+      "1",
+      "0",
+      "2",
+      "3"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "What amount of bits commonly equals one byte?",
+    "choices": [
+      "8",
+      "1",
+      "2",
+      "64"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "When was the DVD invented?",
+    "choices": [
+      "1995",
+      "2000",
+      "1990",
+      "1980"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "easy",
+    "text": "What's the square root of 49?",
+    "choices": [
+      "7",
+      "4",
+      "12",
+      "9"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "text": "How many wheels does a unicycle have?",
+    "choices": [
+      "1",
+      "4",
+      "3",
+      "6"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "easy",
+    "text": "What do you call a baby bat?",
+    "choices": [
+      "Pup",
+      "Cub",
+      "Chick",
+      "Kid"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "easy",
+    "text": "Who painted the Sistine Chapel?",
+    "choices": [
+      "Michelangelo",
+      "Leonardo da Vinci",
+      "Pablo Picasso",
+      "Raphael"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "easy",
+    "text": "Aubrey Graham is better known as",
+    "choices": [
+      "Drake",
+      "Travis Scott",
+      "Lil Wayne",
+      "2 Chainz"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "easy",
+    "text": "How many dice are used in the game of Yahtzee?",
+    "choices": [
+      "Five",
+      "Four",
+      "Six",
+      "Eight"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "easy",
+    "text": "Who wrote \"Harry Potter\"?",
+    "choices": [
+      "J.K. Rowling",
+      "J.R.R. Tolkien",
+      "Terry Pratchett",
+      "Daniel Radcliffe"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "easy",
+    "text": "What type of animal is Disney's Bambi?",
+    "choices": [
+      "Deer",
+      "Elephant",
+      "Wolf",
+      "Mouse"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "text": "Who is Batman?",
+    "choices": [
+      "Bruce Wayne",
+      "Clark Kent",
+      "Barry Allen",
+      "Tony Stark"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "text": "What was Dorothy's surname in 'The Wizard Of Oz'?",
+    "choices": [
+      "Gale",
+      "Perkins",
+      "Day",
+      "Parker"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "easy",
+    "text": "Satella in \"Re:Zero\" is the witch of what?",
+    "choices": [
+      "Envy",
+      "Pride",
+      "Sloth",
+      "Wrath"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "easy",
+    "text": "What is not a wind instrument?",
+    "choices": [
+      "Viola",
+      "Oboe",
+      "Trombone",
+      "Duduk"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "easy",
+    "text": "How many plays is Shakespeare generally considered to have written?",
+    "choices": [
+      "37",
+      "18",
+      "54",
+      "25"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "easy",
+    "text": "In Supernatural, what's is Sam's brothers name?",
+    "choices": [
+      "Dean",
+      "Dave",
+      "Steve",
+      "Mike"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "easy",
+    "text": "What is the maximum HP in Terraria?",
+    "choices": [
+      "500",
+      "400",
+      "1000",
+      "100"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "text": "How many colors are there in a rainbow?",
+    "choices": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "How many time zones does China have?",
+    "choices": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "easy",
+    "text": "What year did World War I begin?",
+    "choices": [
+      "1914",
+      "1905",
+      "1919",
+      "1925"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "easy",
+    "text": "The greek god Poseidon was the god of what?",
+    "choices": [
+      "The Sea",
+      "War",
+      "Sun",
+      "Fire"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "easy",
+    "text": "Who was the 45th President of the United States?",
+    "choices": [
+      "Donald Trump",
+      "Barack Obama",
+      "Bill Clinton",
+      "George Bush"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "The human heart has how many chambers?",
+    "choices": [
+      "4",
+      "2",
+      "6",
+      "3"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "How many values can a single byte represent?",
+    "choices": [
+      "256",
+      "8",
+      "1",
+      "1024"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "When was the iPhone released?",
+    "choices": [
+      "2007",
+      "2005",
+      "2006",
+      "2004"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "easy",
+    "text": "How many sides does a heptagon have?",
+    "choices": [
+      "7",
+      "8",
+      "6",
+      "5"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "When was the FC Schalke 04 founded?",
+    "choices": [
+      "1904",
+      "1909",
+      "2008",
+      "1999"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "text": "The LS3 engine is how many cubic inches?",
+    "choices": [
+      "376",
+      "346",
+      "364",
+      "427"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "easy",
+    "text": "How many teeth does an adult rabbit have?",
+    "choices": [
+      "28",
+      "30",
+      "26",
+      "24"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "easy",
+    "text": "Who painted the Mona Lisa?",
+    "choices": [
+      "Leonardo da Vinci",
+      "Pablo Picasso",
+      "Vincent van Gogh",
+      "Michelangelo"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "easy",
+    "text": "How many spaces are there on a standard Monopoly board?",
+    "choices": [
+      "40",
+      "28",
+      "55",
+      "36"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "easy",
+    "text": "Who wrote \"A Tale of Two Cities\"?",
+    "choices": [
+      "Charles Dickens",
+      "Charles Darwin",
+      "Mark Twain",
+      "Roald Dahl"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "easy",
+    "text": "In South Park, what is Stan's surname?",
+    "choices": [
+      "Marsh",
+      "Stotch",
+      "Broflovski",
+      "Tweak"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "text": "Which planet did Superman come from?",
+    "choices": [
+      "Krypton",
+      "Avalon",
+      "Xolnar",
+      "Starhaven"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "text": "Which year was the first official Youtube Rewind released?",
+    "choices": [
+      "2010",
+      "2012",
+      "2011",
+      "2013"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "easy",
+    "text": "What is the name of the stuffed lion in Bleach?",
+    "choices": [
+      "Kon",
+      "Jo",
+      "Urdiu",
+      "Chad"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "easy",
+    "text": "When was Gangnam Style uploaded to YouTube?",
+    "choices": [
+      "2012",
+      "2013",
+      "2014",
+      "2011"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "easy",
+    "text": "In the Star Trek universe, what color is Vulcan blood?",
+    "choices": [
+      "Green",
+      "Blue",
+      "Red",
+      "Purple"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "easy",
+    "text": "In \"Undertale\", how many main endings are there?",
+    "choices": [
+      "3",
+      "2",
+      "5",
+      "13"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "text": "Five dollars is worth how many nickels?",
+    "choices": [
+      "100",
+      "50",
+      "25",
+      "69"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "How many countries does Mexico border?",
+    "choices": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "easy",
+    "text": "How many manned moon landings have there been?",
+    "choices": [
+      "6",
+      "1",
+      "3",
+      "7"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "easy",
+    "text": "In most traditions, who was the wife of Zeus?",
+    "choices": [
+      "Hera",
+      "Aphrodite",
+      "Athena",
+      "Hestia"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "easy",
+    "text": "The largest consumer market in 2015 was...",
+    "choices": [
+      "The United States of America",
+      "Germany",
+      "Japan",
+      "United Kingdom"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "What does GHz stand for?",
+    "choices": [
+      "Gigahertz",
+      "Gigahotz",
+      "Gigahetz",
+      "Gigahatz"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "When was the Tamagotchi digital pet released?",
+    "choices": [
+      "1996",
+      "1989",
+      "1992",
+      "1990"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "easy",
+    "text": "How many sides does a trapezium have?",
+    "choices": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "Which NFL team plays for New England?",
+    "choices": [
+      "Patriots",
+      "Chiefs",
+      "Dolphins",
+      "49ers"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "text": "The LS7 engine is how many cubic inches?",
+    "choices": [
+      "427",
+      "346",
+      "364",
+      "376"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "easy",
+    "text": "What is the name of a rabbit's abode?",
+    "choices": [
+      "Burrow",
+      "Nest",
+      "Den",
+      "Dray"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "easy",
+    "text": "Who painted The Starry Night?",
+    "choices": [
+      "Vincent van Gogh",
+      "Pablo Picasso",
+      "Leonardo da Vinci",
+      "Michelangelo"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "easy",
+    "text": "By what name is Carlos Estevez better known?",
+    "choices": [
+      "Charlie Sheen",
+      "Ricky Martin",
+      "Bruno Mars",
+      "Joaquin Phoenix"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "easy",
+    "text": "In which year was the pen and paper RPG \"Deadlands\" released?",
+    "choices": [
+      "1996",
+      "2003",
+      "1999",
+      "1993"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "easy",
+    "text": "What's Harry Potter's dad's name?",
+    "choices": [
+      "James Potter",
+      "Joey Potter",
+      "Frank Potter",
+      "Hairy Potter Sr."
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "easy",
+    "text": "Who is Winnie the Pooh's gloomy donkey friend?",
+    "choices": [
+      "Eeyore",
+      "Piglet",
+      "Tigger",
+      "Kanga"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "text": "What's the race of Invincible's father?",
+    "choices": [
+      "Viltrumite",
+      "Kryptonian",
+      "Kree",
+      "Irken"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "text": "What was the first James Bond film?",
+    "choices": [
+      "Dr. No",
+      "Goldfinger",
+      "From Russia With Love",
+      "Thunderball"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "easy",
+    "text": "What was Ash Ketchum's second Pokemon?",
+    "choices": [
+      "Caterpie",
+      "Charmander",
+      "Pikachu",
+      "Pidgey"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "easy",
+    "text": "How many studio albums have the duo Daft Punk released?",
+    "choices": [
+      "4",
+      "1",
+      "5",
+      "2"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "easy",
+    "text": "Who wrote the musical \"Hamilton\"?",
+    "choices": [
+      "Lin-Manuel Miranda",
+      "Andrew Lloyd Webber",
+      "Nell Benjamin",
+      "Tom Kitt"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "easy",
+    "text": "In Two and a Half Men, what is Alan Harper's son's name?",
+    "choices": [
+      "Jake",
+      "John",
+      "Jeremy",
+      "James"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "easy",
+    "text": "When was the game 'Portal 2' released?",
+    "choices": [
+      "2011",
+      "2014",
+      "2009",
+      "2007"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "text": "What are Panama hats made out of?",
+    "choices": [
+      "Straw",
+      "Silk",
+      "Hemp",
+      "Flax"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "How many federal states does Germany have?",
+    "choices": [
+      "16",
+      "13",
+      "32",
+      "25"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "easy",
+    "text": "When did the Byzantine Empire collapse?",
+    "choices": [
+      "1453",
+      "1299",
+      "1353",
+      "1498"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "easy",
+    "text": "In Greek mythology, who is the god of wine?",
+    "choices": [
+      "Dionysus",
+      "Hephaestus",
+      "Demeter",
+      "Apollo"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "easy",
+    "text": "Which of the following Pacific Islander countries is ruled by a constitutional monarchy?",
+    "choices": [
+      "Tonga",
+      "Palau",
+      "Fiji",
+      "Kiribati"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "How many planets make up our Solar System?",
+    "choices": [
+      "8",
+      "7",
+      "9",
+      "6"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "How long is an IPv6 address?",
+    "choices": [
+      "128 bits",
+      "32 bits",
+      "64 bits",
+      "128 bytes"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "When did the CD begin to appear on the consumer market?",
+    "choices": [
+      "1982",
+      "1992",
+      "1972",
+      "1962"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "easy",
+    "text": "What is the symbol for Displacement?",
+    "choices": [
+      "Δr",
+      "dr",
+      "Dp",
+      "r"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "How many points did LeBron James score in his first NBA game?",
+    "choices": [
+      "25",
+      "19",
+      "69",
+      "41"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "text": "The LS1 engine is how many cubic inches?",
+    "choices": [
+      "346",
+      "350",
+      "355",
+      "360"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "easy",
+    "text": "What colour is the female blackbird?",
+    "choices": [
+      "Brown",
+      "Black",
+      "White",
+      "Yellow"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "easy",
+    "text": "Who sculpted the statue of David?",
+    "choices": [
+      "Michelangelo",
+      "Gian Lorenzo Bernini",
+      "Auguste Rodin",
+      "Donatello"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "easy",
+    "text": "Neil Hamburger is played by which comedian?",
+    "choices": [
+      "Gregg Turkington",
+      "Nathan Fielder",
+      "Tim Heidecker",
+      "Todd Glass"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "easy",
+    "text": "How many pieces are there on the board at the start of a game of chess?",
+    "choices": [
+      "32",
+      "16",
+      "20",
+      "36"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "easy",
+    "text": "\"Green Eggs And Ham\" is a book by which author?",
+    "choices": [
+      "Dr. Seuss",
+      "Beatrix Potter",
+      "Roald Dahl",
+      "A.A. Milne"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "easy",
+    "text": "What was the first Disney movie to use CGI?",
+    "choices": [
+      "The Black Cauldron",
+      "Tron",
+      "Toy Story",
+      "Fantasia"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "text": "In \"Homestuck\" what is Dave Strider's guardian?",
+    "choices": [
+      "Bro",
+      "Becquerel",
+      "Doc Scratch",
+      "Halley"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "text": "In \"ALF\", what was ALF's real name?",
+    "choices": [
+      "Gordon Shumway",
+      "Gordon Milipp",
+      "Gordon Foster",
+      "Gordon von Gam"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "easy",
+    "text": "How many members are there in the band Nirvana?",
+    "choices": [
+      "Three",
+      "Two",
+      "Four",
+      "Five"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "easy",
+    "text": "Which Shakespeare play inspired the musical 'West Side Story'?",
+    "choices": [
+      "Romeo & Juliet",
+      "Hamlet",
+      "Macbeth",
+      "Othello"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "easy",
+    "text": "When did the TV show Rick and Morty first air on Adult Swim?",
+    "choices": [
+      "2013",
+      "2014",
+      "2016",
+      "2015"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "easy",
+    "text": "In what year was Hearthstone released?",
+    "choices": [
+      "2014",
+      "2011",
+      "2013",
+      "2012"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "text": "What is Cynophobia the fear of?",
+    "choices": [
+      "Dogs",
+      "Birds",
+      "Flying",
+      "Germs"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "How many stars are featured on New Zealand's flag?",
+    "choices": [
+      "4",
+      "5",
+      "2",
+      "0"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "easy",
+    "text": "How long did World War II last?",
+    "choices": [
+      "6 years",
+      "4 years",
+      "5 years",
+      "7 years"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "easy",
+    "text": "Who was the King of Gods in Ancient Greek mythology?",
+    "choices": [
+      "Zeus",
+      "Apollo",
+      "Hermes",
+      "Poseidon"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "easy",
+    "text": "Former United States President Bill Clinton famously played which instrument?",
+    "choices": [
+      "Saxophone",
+      "Baritone horn",
+      "Piano",
+      "Violin"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "How many bones are in the human body?",
+    "choices": [
+      "206",
+      "203",
+      "209",
+      "200"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "What is the domain name for the country Tuvalu?",
+    "choices": [
+      ".tv",
+      ".tu",
+      ".tt",
+      ".tl"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "Which gaming console is developed by Sony?",
+    "choices": [
+      "PlayStation",
+      "Xbox",
+      "Atari",
+      "Nintendo Switch"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "easy",
+    "text": "What prime number comes next after 19?",
+    "choices": [
+      "23",
+      "25",
+      "21",
+      "27"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "Which country hosted the 2022 FIFA World Cup?",
+    "choices": [
+      "Qatar",
+      "USA",
+      "Japan",
+      "Switzerland"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "text": "The LS2 engine is how many cubic inches?",
+    "choices": [
+      "364",
+      "346",
+      "376",
+      "402"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "easy",
+    "text": "What is Grumpy Cat's real name?",
+    "choices": [
+      "Tardar Sauce",
+      "Sauce",
+      "Minnie",
+      "Broccoli"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "easy",
+    "text": "Who painted the biblical fresco The Creation of Adam?",
+    "choices": [
+      "Michelangelo",
+      "Leonardo da Vinci",
+      "Caravaggio",
+      "Rembrandt"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "easy",
+    "text": "By which name is Ramon Estevez better known as?",
+    "choices": [
+      "Martin Sheen",
+      "Charlie Sheen",
+      "Ramon Sheen",
+      "Emilio Estevez"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "easy",
+    "text": "Carcassonne is based on which French town?",
+    "choices": [
+      "Carcassonne",
+      "Paris",
+      "Marseille",
+      "Clermont-Ferrand"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "easy",
+    "text": "Who was the original author of Frankenstein?",
+    "choices": [
+      "Mary Shelley",
+      "Edgar Allan Poe",
+      "Bram Stoker",
+      "H. P. Lovecraft"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "easy",
+    "text": "Who voiced the Genie in Disney's \"Aladdin\"?",
+    "choices": [
+      "Robin Williams",
+      "Billy Crystal",
+      "Adam Sandler",
+      "Jim Carrey"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "text": "In \"Homestuck\" the \"Kingdom of Darkness\" is also known as?",
+    "choices": [
+      "Derse",
+      "Skaia",
+      "Prospit",
+      "The Medium"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "text": "Which of these films is NOT set in Los Angeles?",
+    "choices": [
+      "RoboCop",
+      "Blade Runner",
+      "The Terminator",
+      "Predator 2"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "easy",
+    "text": "In \"One Piece,\" what color is Tony Tony Chopper's nose?",
+    "choices": [
+      "Blue",
+      "Black",
+      "Grey",
+      "Red"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "easy",
+    "text": "The \"K\" in \"K-Pop\" stands for which word?",
+    "choices": [
+      "Korean",
+      "Kenyan",
+      "Kazakhstan",
+      "Kuwaiti"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "easy",
+    "text": "Who wrote the award winning musical \"In The Heights\"?",
+    "choices": [
+      "Lin-Manuel Miranda",
+      "Steven Sondheim",
+      "Francis Scott Key",
+      "John Phillips Sousa"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "easy",
+    "text": "How many seasons did the Sci-Fi television show \"Stargate Universe\" have?",
+    "choices": [
+      "2",
+      "10",
+      "5",
+      "3"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "easy",
+    "text": "How many differently shaped Tetris pieces are there?",
+    "choices": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "text": "How many letters are in the English alphabet?",
+    "choices": [
+      "26",
+      "30",
+      "17",
+      "5"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "What is the capital of Spain?",
+    "choices": [
+      "Madrid",
+      "Barcelona",
+      "Sevilla",
+      "Toledo"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "easy",
+    "text": "In what year was the M1911 pistol designed?",
+    "choices": [
+      "1911",
+      "1907",
+      "1899",
+      "1917"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "easy",
+    "text": "What mytological creatures have women's faces and vultures' bodies?",
+    "choices": [
+      "Harpies",
+      "Mermaids",
+      "Nymph",
+      "Lilith"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "easy",
+    "text": "Whose 2016 presidential campaign slogan was \"Make America Great Again\"?",
+    "choices": [
+      "Donald Trump",
+      "Ted Cruz",
+      "Marco Rubio",
+      "Bernie Sanders"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "text": "What is the elemental symbol for mercury?",
+    "choices": [
+      "Hg",
+      "Me",
+      "Mc",
+      "Hy"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "How many kilobytes in one gigabyte (in decimal)?",
+    "choices": [
+      "1000000",
+      "1024",
+      "1000",
+      "1048576"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "Which virtual assistant is developed by Amazon?",
+    "choices": [
+      "Alexa",
+      "Google Assistant",
+      "Siri",
+      "Cortana"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "easy",
+    "text": "How many degrees make a full circle?",
+    "choices": [
+      "360",
+      "180",
+      "90",
+      "720"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "text": "What UK Train does NOT go over 125MPH?",
+    "choices": [
+      "Sprinter",
+      "Class 43",
+      "Javelin",
+      "Pendolino"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "easy",
+    "text": "What is the collective noun for a group of crows?",
+    "choices": [
+      "Murder",
+      "Pack",
+      "Gaggle",
+      "Herd"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "easy",
+    "text": "Which painting was not made by Vincent Van Gogh?",
+    "choices": [
+      "The Ninth Wave",
+      "Café Terrace at Night",
+      "Bedroom In Arles",
+      "Starry Night"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "easy",
+    "text": "Which actress married Michael Douglas in 2000?",
+    "choices": [
+      "Catherine Zeta-Jones",
+      "Ruth Jones",
+      "Pam Ferris",
+      "Sara Sugarman"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "easy",
+    "text": "Which of the following is NOT a class in Dungeons and Dragons 5e?",
+    "choices": [
+      "Engineer",
+      "Fighter",
+      "Paladin",
+      "Bard"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "easy",
+    "text": "What is the name of the three headed dog in Harry Potter and the Sorcerer's Stone?",
+    "choices": [
+      "Fluffy",
+      "Spike",
+      "Poofy",
+      "Spot"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "easy",
+    "text": "Which of these is NOT a Disney cartoon character?",
+    "choices": [
+      "Daffy Duck",
+      "Donald Duck",
+      "Daisy Duck",
+      "Scrooge McDuck"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "text": "This Marvel superhero is often called \"The man without fear\".",
+    "choices": [
+      "Daredevil",
+      "Thor",
+      "Wolverine",
+      "Hulk"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "text": "What is the orange and white bot's name in \"Star Wars: The Force Awakens\"?",
+    "choices": [
+      "BB-8",
+      "BB-3",
+      "AA-A",
+      "R2-D2"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "easy",
+    "text": "In Ms. Kobayashi's Dragon Maid, who is Kobayashi's maid?",
+    "choices": [
+      "Tohru",
+      "Lucoa",
+      "Kanna",
+      "Elma"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "easy",
+    "text": "Who had a 1983 hit with the song 'Africa'?",
+    "choices": [
+      "Toto",
+      "Foreigner",
+      "Steely Dan",
+      "Journey"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "easy",
+    "text": "In Shakespeare's play Julius Caesar, Caesar's last words were...",
+    "choices": [
+      "Et tu, Brute?",
+      "Iacta alea est!",
+      "Vidi, vini, vici.",
+      "Aegri somnia vana."
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "easy",
+    "text": "How many seasons did the Sci-Fi television show \"Stargate Atlantis\" have?",
+    "choices": [
+      "5",
+      "10",
+      "2",
+      "7"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "easy",
+    "text": "In what year was \"Antichamber\" released?",
+    "choices": [
+      "2013",
+      "2012",
+      "2014",
+      "2011"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "text": "When was the website reddit founded ?",
+    "choices": [
+      "2005",
+      "2008",
+      "2004",
+      "2006"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "How many US states start with the letter K?",
+    "choices": [
+      "Two",
+      "One",
+      "None",
+      "Three"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "easy",
+    "text": "What country joined the EU in 2013?",
+    "choices": [
+      "Croatia",
+      "Bulgaria",
+      "Slovenia",
+      "Turkey"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "easy",
+    "text": "The ancient Roman god of war was commonly known as which of the following?",
+    "choices": [
+      "Mars",
+      "Jupiter",
+      "Juno",
+      "Ares"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "easy",
+    "text": "According to the United States Constitution, how old must a person be to be elected President of the United States?",
+    "choices": [
+      "35",
+      "30",
+      "40",
+      "45"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "What round is a classic AK-47 chambered in?",
+    "choices": [
+      "7.62x39mm",
+      "7.62x51mm",
+      "5.56x45mm",
+      "5.45x39mm"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "easy",
+    "text": "In Roman Numerals, what does XL equate to?",
+    "choices": [
+      "40",
+      "60",
+      "15",
+      "90"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "In what sport is a \"shuttlecock\" used?",
+    "choices": [
+      "Badminton",
+      "Table Tennis",
+      "Rugby",
+      "Cricket"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "easy",
+    "text": "Which class of animals are newts members of?",
+    "choices": [
+      "Amphibian",
+      "Fish",
+      "Reptiles",
+      "Mammals"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "easy",
+    "text": "What is the world's oldest known piece of fiction?",
+    "choices": [
+      "Epic of Gilgamesh",
+      "Papyrus of Ani",
+      "Code of Hammurabi",
+      "Rosetta Stone"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "easy",
+    "text": "What is the maximum level you can have in a single class in Dungeons and Dragons (5e)?",
+    "choices": [
+      "20",
+      "30",
+      "15",
+      "25"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "easy",
+    "text": "What is the name of Sherlock Holmes's brother?",
+    "choices": [
+      "Mycroft Holmes",
+      "Mederi Holmes",
+      "Martin Holmes",
+      "Herbie Hancock Holmes"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "easy",
+    "text": "Which of these characters from \"SpongeBob SquarePants\" is not a squid?",
+    "choices": [
+      "Gary",
+      "Orvillie",
+      "Squidward",
+      "Squidette"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "text": "What is the full first name of the babysitter in Calvin and Hobbes?",
+    "choices": [
+      "Rosalyn",
+      "Rose",
+      "Ruby",
+      "Rachel"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "text": "What was the first monster to appear alongside Godzilla?",
+    "choices": [
+      "Anguirus",
+      "King Kong",
+      "Mothra",
+      "King Ghidora"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "easy",
+    "text": "In the 9th Pokemon movie, who is the Prince of the Sea?",
+    "choices": [
+      "Manaphy",
+      "Ash",
+      "May",
+      "Phantom"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "easy",
+    "text": "The tuba is a part of which musical family?",
+    "choices": [
+      "Brass",
+      "Percussion",
+      "Strings",
+      "Woodwind"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "easy",
+    "text": "\"Doctor Who\" star David Tennant performed in a rendition of which Shakespearean play?",
+    "choices": [
+      "Hamlet",
+      "The Tempest",
+      "Othello",
+      "The Taming of the Shrew"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "easy",
+    "text": "What is the name of Chris's brother in \"Everybody Hates Chris\"?",
+    "choices": [
+      "Drew",
+      "Jerome",
+      "Greg",
+      "Joe"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "easy",
+    "text": "What year was Super Mario Bros. released?",
+    "choices": [
+      "1985",
+      "1983",
+      "1987",
+      "1986"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "text": "How many furlongs are there in a mile?",
+    "choices": [
+      "Eight",
+      "Two",
+      "Four",
+      "Six"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "text": "What is the capital of India?",
+    "choices": [
+      "New Delhi",
+      "Beijing",
+      "Montreal",
+      "Tithi"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "easy",
+    "text": "Which country was Josef Stalin born in?",
+    "choices": [
+      "Georgia",
+      "Russia",
+      "Germany",
+      "Poland"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "easy",
+    "text": "Who was the only god from Greece who did not get a name change in Rome?",
+    "choices": [
+      "Apollo",
+      "Demeter",
+      "Zeus",
+      "Athena"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "easy",
+    "text": "Which former US president was nicknamed \"Teddy\" after he refused to shoot a defenseless black bear?",
+    "choices": [
+      "Theodore Roosevelt",
+      "Woodrow Wilson",
+      "James F. Fielder",
+      "Andrew Jackson"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "On Twitter, what was the original character limit for a Tweet?",
+    "choices": [
+      "140",
+      "120",
+      "160",
+      "100"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "easy",
+    "text": "Which of the following is not a type of computer mouse?",
+    "choices": [
+      "Smoothie mouse",
+      "Drum mouse",
+      "Trackball mouse",
+      "Optical mouse"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "text": "What year did the New Orleans Saints win the Super Bowl?",
+    "choices": [
+      "2010",
+      "2008",
+      "2009",
+      "2011"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "text": "Where are the cars of the brand \"Ferrari\" manufactured?",
+    "choices": [
+      "Italy",
+      "Romania",
+      "Germany",
+      "Russia"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "easy",
+    "text": "What is the fastest land animal?",
+    "choices": [
+      "Cheetah",
+      "Lion",
+      "Thomson’s Gazelle",
+      "Pronghorn Antelope"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "easy",
+    "text": "What is the name of the Japanese art of folding paper into decorative shapes and figures?",
+    "choices": [
+      "Origami",
+      "Sumi-e",
+      "Ukiyo-e",
+      "Haiku"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "easy",
+    "text": "What was James Coburn's last film role before his death?",
+    "choices": [
+      "American Gun",
+      "Monsters Inc",
+      "Texas Rangers",
+      "Snow Dogs"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "easy",
+    "text": "In a standard game of Monopoly, what colour are the two cheapest properties?",
+    "choices": [
+      "Brown",
+      "Green",
+      "Yellow",
+      "Blue"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "easy",
+    "text": "Who wrote the young adult novel \"The Fault in Our Stars\"?",
+    "choices": [
+      "John Green",
+      "Stephenie Meyer",
+      "Suzanne Collins",
+      "Stephen Chbosky"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "easy",
+    "text": "In the Pixar film, \"Toy Story\" what was the name of the child who owned the toys?",
+    "choices": [
+      "Andy",
+      "Edward",
+      "Danny",
+      "Matt"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "text": "What is the alter-ego of the DC comics character \"Superman\"?",
+    "choices": [
+      "Clark Kent",
+      "Bruce Wayne",
+      "Arthur Curry",
+      "John Jones"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "text": "Who plays Alice in the Resident Evil movies?",
+    "choices": [
+      "Milla Jovovich",
+      "Madison Derpe",
+      "Milla Johnson",
+      "Kim Demp"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "medium",
+    "text": "What are rhino's horn made of?",
+    "choices": [
+      "Keratin",
+      "Bone",
+      "Ivory",
+      "Skin"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "medium",
+    "text": "Which time signature is commonly known as “Cut Time?”",
+    "choices": [
+      "2/2",
+      "4/4",
+      "6/8",
+      "3/4"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "medium",
+    "text": "In what year did \"Bob Ross\" die?",
+    "choices": [
+      "1995",
+      "1986",
+      "1989",
+      "1997"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "medium",
+    "text": "How many points is the Z tile worth in Scrabble?",
+    "choices": [
+      "10",
+      "8",
+      "5",
+      "6"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "medium",
+    "text": "How many books are in the Chronicles of Narnia series?",
+    "choices": [
+      "7",
+      "6",
+      "8",
+      "5"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "text": "What is Homestuck character Gamzee's last name?",
+    "choices": [
+      "Makara",
+      "Makera",
+      "Makare",
+      "Makrea"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "text": "What year did the movie \"Napoleon Dynamite\" come out?",
+    "choices": [
+      "2004",
+      "2002",
+      "2003",
+      "2005"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "medium",
+    "text": "Which studio made Cowboy Bebop?",
+    "choices": [
+      "Sunrise",
+      "Bones",
+      "Madhouse",
+      "Pierriot"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "medium",
+    "text": "When was the play \"Macbeth\" written?",
+    "choices": [
+      "1606",
+      "1605",
+      "1723",
+      "1628"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "medium",
+    "text": "What year was Netflix founded?",
+    "choices": [
+      "1997",
+      "1999",
+      "2004",
+      "2001"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "medium",
+    "text": "When was \"System Shock\" released?",
+    "choices": [
+      "1994",
+      "1995",
+      "2000",
+      "1998"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "text": "When was WhatsApp founded?",
+    "choices": [
+      "2009",
+      "2007",
+      "2012",
+      "2010"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "How many states are in Australia?",
+    "choices": [
+      "6",
+      "7",
+      "8",
+      "5"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "medium",
+    "text": "What year did the Vietnam War end?",
+    "choices": [
+      "1975",
+      "1978",
+      "1967",
+      "1969"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "medium",
+    "text": "Hera is god of...",
+    "choices": [
+      "Marriage",
+      "Agriculture",
+      "Sea",
+      "War"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "medium",
+    "text": "The Watergate Scandal occured in what year?",
+    "choices": [
+      "1972",
+      "1973",
+      "1974",
+      "1971"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "The human right lung has how many lobes?",
+    "choices": [
+      "3",
+      "4",
+      "2",
+      "1"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "How many cores does the Intel i7-6950X have?",
+    "choices": [
+      "10",
+      "12",
+      "8",
+      "4"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "Which company developed the Hololens?",
+    "choices": [
+      "Microsoft",
+      "HTC",
+      "Oculus",
+      "Tobii"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "text": "What is the Roman numeral for 500?",
+    "choices": [
+      "D",
+      "L",
+      "C",
+      "X"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "How many French Open's did Björn Borg win?",
+    "choices": [
+      "6",
+      "4",
+      "9",
+      "2"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "text": "When was Tesla founded?",
+    "choices": [
+      "2003",
+      "2008",
+      "2005",
+      "2007"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "medium",
+    "text": "What type of animal is a natterjack?",
+    "choices": [
+      "Toad",
+      "Bird",
+      "Fish",
+      "Insect"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "medium",
+    "text": "Which of these are the name of a famous marker brand?",
+    "choices": [
+      "Copic",
+      "Dopix",
+      "Cofix",
+      "Marx"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "medium",
+    "text": "Donald J. Trump's Middle Name is...",
+    "choices": [
+      "John",
+      "Jeff",
+      "Jerald",
+      "Jason"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "medium",
+    "text": "The board game, Nightmare was released in what year?",
+    "choices": [
+      "1991",
+      "1992",
+      "1989",
+      "1995"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "medium",
+    "text": "What is the name of Eragon's dragon in \"Eragon\"?",
+    "choices": [
+      "Saphira",
+      "Glaedr",
+      "Thorn",
+      "Arya"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "medium",
+    "text": "What is Scooby-Doo's real name?",
+    "choices": [
+      "Scoobert",
+      "Scooter",
+      "Scrappy",
+      "Shooby"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "text": "Who authored The Adventures of Tintin?",
+    "choices": [
+      "Hergé",
+      "E.P. Jacobs",
+      "Rin Tin Tin",
+      "Chic Young"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "text": "In what year was the movie \"Police Academy\" released?",
+    "choices": [
+      "1984",
+      "1986",
+      "1985",
+      "1983"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "medium",
+    "text": "Who is the main character in One Piece?",
+    "choices": [
+      "Luffy",
+      "Shanks",
+      "Zoro",
+      "Smoker"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "medium",
+    "text": "Typically, how many keys are on a piano?",
+    "choices": [
+      "88",
+      "24",
+      "12",
+      "96"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "medium",
+    "text": "The musical \"Dirty Rotten Scoundrels\" is set in what country?",
+    "choices": [
+      "France",
+      "USA",
+      "Germany",
+      "Sweden"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "medium",
+    "text": "How long was Ken Jennings' win streak on Jeopardy?",
+    "choices": [
+      "74",
+      "88",
+      "49",
+      "62"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "medium",
+    "text": "How many classes are there in Team Fortress 2?",
+    "choices": [
+      "9",
+      "10",
+      "8",
+      "7"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "text": "What year was Apple Inc. founded?",
+    "choices": [
+      "1976",
+      "1978",
+      "1980",
+      "1974"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "How many time zones are in Russia?",
+    "choices": [
+      "11",
+      "8",
+      "5",
+      "2"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "medium",
+    "text": "The Korean War started in what year?",
+    "choices": [
+      "1950",
+      "1945",
+      "1960",
+      "1912"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "medium",
+    "text": "Who is the God Loki's son?",
+    "choices": [
+      "Fenrir",
+      "Odin",
+      "Hel",
+      "Sigyn"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "medium",
+    "text": "What year did Gerald Ford Become President?",
+    "choices": [
+      "1974",
+      "1977",
+      "1973",
+      "1969"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "What is the chemical symbol for lead?",
+    "choices": [
+      "Pb",
+      "Ld",
+      "Le",
+      "Pm"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "How many bytes are in a single Kibibyte?",
+    "choices": [
+      "1024",
+      "2400",
+      "1000",
+      "1240"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "What is the \"Mitsubishi Wakamaru\"?",
+    "choices": [
+      "A robot",
+      "A pickup truck",
+      "An motorcycle",
+      "A motorboat"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "text": "How many zeros are there in a googol?",
+    "choices": [
+      "100",
+      "10",
+      "1,000",
+      "1,000,000"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "text": "When was Cadillac founded?",
+    "choices": [
+      "1902",
+      "1964",
+      "1898",
+      "1985"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "medium",
+    "text": "What is the collective noun for bears?",
+    "choices": [
+      "Sloth",
+      "Drove",
+      "Tribe",
+      "Husk"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "medium",
+    "text": "Who designed the Chupa Chups logo?",
+    "choices": [
+      "Salvador Dali",
+      "Pablo Picasso",
+      "Andy Warhol",
+      "Vincent van Gogh"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "medium",
+    "text": "How old was Muhammad Ali when he died?",
+    "choices": [
+      "74",
+      "61",
+      "He's still alive",
+      "56"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "medium",
+    "text": "Which of the following tabletop games is the oldest?",
+    "choices": [
+      "Go",
+      "Chess",
+      "Mahjong",
+      "Shogi"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "medium",
+    "text": "In \"Little Women\", which of the March sisters married Laurie?",
+    "choices": [
+      "Amy",
+      "Beth",
+      "Jo",
+      "Meg"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "medium",
+    "text": "How many episodes were in season five of Samurai Jack?",
+    "choices": [
+      "10",
+      "12",
+      "11",
+      "13"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "text": "Who created Ultron of Earth-616?",
+    "choices": [
+      "Henry Pym",
+      "Amadeus Cho",
+      "Tony Stark",
+      "Reed Richards"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "text": "In Finding Nemo, what was the name of Nemo's mom?",
+    "choices": [
+      "Coral",
+      "Sandy",
+      "Pearl",
+      "Shelly"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "medium",
+    "text": "What studio animated Fullmetal Alchemist?",
+    "choices": [
+      "Bones",
+      "Trigger",
+      "Pierrot",
+      "xebec"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "medium",
+    "text": "In what year was Taylor Swift born?",
+    "choices": [
+      "1989",
+      "1988",
+      "1987",
+      "1990"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "medium",
+    "text": "What was George Bizet's last opera?",
+    "choices": [
+      "Carmen",
+      "Don Rodrigue",
+      "Grisélidis",
+      "Les pêcheurs de perles"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "medium",
+    "text": "What was Nickelodeon's original name?",
+    "choices": [
+      "Pinwheel",
+      "MTVKids",
+      "KidsTV",
+      "Splat!"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "text": "What is the currency of Poland?",
+    "choices": [
+      "Złoty",
+      "Ruble",
+      "Euro",
+      "Krone"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "How many rivers are in Saudi Arabia?",
+    "choices": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "medium",
+    "text": "When did Norway get its constitution?",
+    "choices": [
+      "1814",
+      "1932",
+      "1905",
+      "1854"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "medium",
+    "text": "Neptune's greek name was...",
+    "choices": [
+      "Poseidon",
+      "Ares",
+      "Zeus",
+      "Apollo"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "medium",
+    "text": "Which of these is NOT one of Donald Trump's children?",
+    "choices": [
+      "Julius",
+      "Donald Jr.",
+      "Ivanka",
+      "Eric"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "What is the atomic number of Uranium",
+    "choices": [
+      "92",
+      "235",
+      "17",
+      "167"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "What was Bitcoin's block size limit in 2010?",
+    "choices": [
+      "1 MB",
+      "1GB",
+      "1 KB",
+      "1 TB"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "Which company designed the \"Betamax\" video cassette format?",
+    "choices": [
+      "Sony",
+      "Panasonic",
+      "LG",
+      "Fujitsu"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "text": "What is the derivative of sin(x)",
+    "choices": [
+      "cos(x)",
+      "csc(x)",
+      "-cos(x)",
+      "-sin(x)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "What year was hockey legend Wayne Gretzky born?",
+    "choices": [
+      "1961",
+      "1965",
+      "1959",
+      "1963"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "text": "Which one of the following is not made by Ford?",
+    "choices": [
+      "Camry",
+      "Fusion",
+      "Model A",
+      "F-150"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "medium",
+    "text": "What is the collective noun for rats?",
+    "choices": [
+      "Mischief",
+      "Pack",
+      "Race",
+      "Drift"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "medium",
+    "text": "What nationality was the surrealist painter Salvador Dali?",
+    "choices": [
+      "Spanish",
+      "Italian",
+      "French",
+      "Portuguese"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "medium",
+    "text": "What year was O.J. Simpson aquitted of his murder charges?",
+    "choices": [
+      "1995",
+      "1992",
+      "1996",
+      "1991"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "medium",
+    "text": "What letter is used to refer to blue mana in the card game Magic The Gathering?",
+    "choices": [
+      "U",
+      "B",
+      "L",
+      "E"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "medium",
+    "text": "What is the fourth book of the Old Testament?",
+    "choices": [
+      "Numbers",
+      "Genesis",
+      "Exodus",
+      "Leviticus"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "medium",
+    "text": "What was the number on Gerald's shirt in \"Hey Arnold!\"?",
+    "choices": [
+      "33",
+      "88",
+      "38",
+      "83"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "text": "What otherworldly land does Thor come from?",
+    "choices": [
+      "Asgard",
+      "Midgard",
+      "Jotunheim",
+      "Sovengarde"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "text": "What is the name of the queen's pet in A Bug's Life?",
+    "choices": [
+      "Aphie",
+      "Flik",
+      "Hopper",
+      "Dot"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "medium",
+    "text": "When was the first episode of Soul Eater released?",
+    "choices": [
+      "2008",
+      "2003",
+      "2005",
+      "2011"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "medium",
+    "text": "How many members are in the Japanese rock band SCANDAL?",
+    "choices": [
+      "4",
+      "5",
+      "2",
+      "18"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "medium",
+    "text": "Which musical has won the most Tony awards?",
+    "choices": [
+      "The Producers",
+      "Hamilton",
+      "Chicago",
+      "Phantom of the Opera"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "medium",
+    "text": "How many seasons did the TV show \"Donkey Kong Country\" last?",
+    "choices": [
+      "2",
+      "1",
+      "4",
+      "5"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "medium",
+    "text": "When was the game \"Roblox\" released?",
+    "choices": [
+      "2006",
+      "2003",
+      "2002",
+      "2007"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "text": "What is a Burgee?",
+    "choices": [
+      "A flag",
+      "A rope",
+      "A window",
+      "A type of food"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "medium",
+    "text": "In what year did the Berlin Wall fall?",
+    "choices": [
+      "1989",
+      "1987",
+      "1991",
+      "1993"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "medium",
+    "text": "A minotaur is half human half what?",
+    "choices": [
+      "Bull",
+      "Cow",
+      "Horse",
+      "Eagle"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "medium",
+    "text": "Before 2016, in which other year did Donald Trump run for President?",
+    "choices": [
+      "2000",
+      "2012",
+      "1988",
+      "2008"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "What is radiation measured in?",
+    "choices": [
+      "Gray",
+      "Watt",
+      "Decibel",
+      "Kelvin"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "Which operating system was released first?",
+    "choices": [
+      "Mac OS",
+      "Windows",
+      "Linux",
+      "OS/2"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "Which company manufactured the iconic TR-808 drum machine?",
+    "choices": [
+      "Roland",
+      "Technics",
+      "Korg",
+      "Casio"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "text": "How many books are in Euclid's Elements of Geometry?",
+    "choices": [
+      "13",
+      "8",
+      "10",
+      "17"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "What is the highest belt you can get in Taekwondo?",
+    "choices": [
+      "Black",
+      "White",
+      "Red",
+      "Green"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "text": "Which supercar company is from Sweden?",
+    "choices": [
+      "Koenigsegg",
+      "Bugatti",
+      "Lamborghini",
+      "McLaren"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "medium",
+    "text": "What color/colour is a polar bear's skin?",
+    "choices": [
+      "Black",
+      "White",
+      "Pink",
+      "Green"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "medium",
+    "text": "Who painted the epic mural Guernica?",
+    "choices": [
+      "Pablo Picasso",
+      "Francisco Goya",
+      "Leonardo da Vinci",
+      "Henri Matisse"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "medium",
+    "text": "When was Elvis Presley born?",
+    "choices": [
+      "January 8, 1935",
+      "December 13, 1931",
+      "July 18, 1940",
+      "April 17, 1938"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "medium",
+    "text": "In what year was the card game Magic: the Gathering first introduced?",
+    "choices": [
+      "1993",
+      "1987",
+      "1998",
+      "2003"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "medium",
+    "text": "What position does Harry Potter play in Quidditch?",
+    "choices": [
+      "Seeker",
+      "Beater",
+      "Chaser",
+      "Keeper"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "medium",
+    "text": "Who created \"RWBY\"?",
+    "choices": [
+      "Monty Oum",
+      "Miles Luna",
+      "Kerry Shawcross",
+      "Shane Newville"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "text": "What is Hellboy's true name?",
+    "choices": [
+      "Anung Un Rama",
+      "Right Hand of Doom",
+      "Ogdru Jahad",
+      "Azzael"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "text": "Who did the score to the original Blade Runner?",
+    "choices": [
+      "Vangelis",
+      "Kitaro",
+      "Yanni",
+      "Enya"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "medium",
+    "text": "What year did the anime \"Himouto! Umaru-chan\" air?",
+    "choices": [
+      "2015",
+      "2014",
+      "2012",
+      "2013"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "medium",
+    "text": "What was David Bowie's real surname?",
+    "choices": [
+      "Jones",
+      "Johnson",
+      "Edwards",
+      "Carter"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "medium",
+    "text": "In which Shakespearean play will you find the suicide of Ophelia?",
+    "choices": [
+      "Hamlet",
+      "Macbeth",
+      "Othello",
+      "King Lear"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "medium",
+    "text": "In what year did \"The Big Bang Theory\" debut on CBS?",
+    "choices": [
+      "2007",
+      "2008",
+      "2006",
+      "2009"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "medium",
+    "text": "What is Solid Snake's real name?",
+    "choices": [
+      "David",
+      "Solid Snake",
+      "John",
+      "Huey"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "How many countries are larger than Australia?",
+    "choices": [
+      "5",
+      "4",
+      "3",
+      "6"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "medium",
+    "text": "When did Norway become free from Sweden?",
+    "choices": [
+      "1905",
+      "1925",
+      "1814",
+      "1834"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "medium",
+    "text": "Who was the Roman god of fire?",
+    "choices": [
+      "Vulcan",
+      "Apollo",
+      "Jupiter",
+      "Mercury"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "medium",
+    "text": "Who was the 40th President of the USA?",
+    "choices": [
+      "Ronald Reagan",
+      "Jimmy Carter",
+      "Bill Clinton",
+      "Richard Nixon"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "What is the chemical formula for ammonia?",
+    "choices": [
+      "NH3",
+      "CO2",
+      "NO3",
+      "CH4"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "When was the programming language \"C#\" released?",
+    "choices": [
+      "2000",
+      "1998",
+      "1999",
+      "2001"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "What are the base station trackers used for the HTC Vive called?",
+    "choices": [
+      "Lighthouse",
+      "Motion",
+      "Constellation",
+      "Trackers"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "text": "At what temperature does temp in °C equal temp in °F?",
+    "choices": [
+      "-40",
+      "+40",
+      "0",
+      "+100"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "How many scoring zones are there on a conventional dart board?",
+    "choices": [
+      "82",
+      "62",
+      "42",
+      "102"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "text": "Which of the following is NOT a Russian car manufacturer?",
+    "choices": [
+      "BYD",
+      "Silant",
+      "Dragon",
+      "GAZ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "medium",
+    "text": "Cashmere is the wool from which kind of animal?",
+    "choices": [
+      "Goat",
+      "Sheep",
+      "Camel",
+      "Llama"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "medium",
+    "text": "Which artist’s studio was known as 'The Factory'?",
+    "choices": [
+      "Andy Warhol",
+      "Roy Lichtenstein",
+      "David Hockney",
+      "Peter Blake"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "medium",
+    "text": "Which television show has Dan Gheesling been on?",
+    "choices": [
+      "Big Brother",
+      "Jeopardy",
+      "Survivor",
+      "The Bachelor"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "medium",
+    "text": "In poker, \"EV\" means what?",
+    "choices": [
+      "Expected Value",
+      "Equity Value",
+      "Equivalent Variation",
+      "Equity Variation"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "medium",
+    "text": "In the \"The Hobbit\", who kills Smaug?",
+    "choices": [
+      "Bard",
+      "Bilbo Baggins",
+      "Gandalf the Grey",
+      "Frodo"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "text": "What's the name of Batman's parents?",
+    "choices": [
+      "Thomas & Martha",
+      "Joey & Jackie",
+      "Jason & Sarah",
+      "Todd & Mira"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "text": "In what year was the first Transformers movie released?",
+    "choices": [
+      "1986",
+      "2007",
+      "1984",
+      "2009"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "medium",
+    "text": "In the \"To Love-Ru\" series, how many Trans-weapons were created?",
+    "choices": [
+      "3",
+      "1",
+      "2",
+      "4"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "medium",
+    "text": "When did Tame Impala release their second album?",
+    "choices": [
+      "2012",
+      "2015",
+      "2010",
+      "1967"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "medium",
+    "text": "The World Chess Championship in Chess, Act 1 is set in which Italian city?",
+    "choices": [
+      "Merano",
+      "Venice",
+      "Milan",
+      "Rome"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "medium",
+    "text": "What was the name of Ross' pet monkey on \"Friends\"?",
+    "choices": [
+      "Marcel",
+      "Jojo",
+      "George",
+      "Champ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "medium",
+    "text": "The creator of the Touhou Project series is:",
+    "choices": [
+      "ZUN",
+      "SUN",
+      "RUN",
+      "PUN"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "text": "When was Hubba Bubba first introduced?",
+    "choices": [
+      "1979",
+      "1984",
+      "1972",
+      "1980"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "How many provinces are in the Netherlands?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "13"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "medium",
+    "text": "In what year did the First World War end?",
+    "choices": [
+      "1918",
+      "1914",
+      "1916",
+      "1912"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "medium",
+    "text": "In Greek Mythology, who killed Achilles?",
+    "choices": [
+      "Paris",
+      "Hector",
+      "Helen",
+      "Pericles"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "medium",
+    "text": "Between 1973 to 1990, what country was ruled by dictator Augusto Pinochet?",
+    "choices": [
+      "Chile",
+      "Ethiopia",
+      "Indonesia",
+      "Nicaragua"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "What are human nails made of?",
+    "choices": [
+      "Keratin",
+      "Bone",
+      "Chitin",
+      "Calcium"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "How fast is USB 3.1 Gen 2 theoretically?",
+    "choices": [
+      "10 Gb/s",
+      "5 Gb/s",
+      "8 Gb/s",
+      "1 Gb/s"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "In what year was the Oculus Rift revealed to the public through a Kickstarter campaign?",
+    "choices": [
+      "2012",
+      "2010",
+      "2011",
+      "2013"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "text": "What Greek letter is used to signify summation?",
+    "choices": [
+      "Sigma",
+      "Delta",
+      "Alpha",
+      "Omega"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "text": "Which car brand does NOT belong to General Motors?",
+    "choices": [
+      "Ford",
+      "Buick",
+      "Cadillac",
+      "Chevrolet"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "medium",
+    "text": "What is the fastest animal?",
+    "choices": [
+      "Peregrine Falcon",
+      "Golden Eagle",
+      "Cheetah",
+      "Horsefly"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "medium",
+    "text": "Which one of these paintings is not by Caspar David Friedrich?",
+    "choices": [
+      "The Black Sea",
+      "The Sea of Ice",
+      "Wanderer above the Sea of Fog",
+      "The Monk by the Sea"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "medium",
+    "text": "What year did radio icon Howard Stern start a job at radio station WNBC?",
+    "choices": [
+      "1982",
+      "1985",
+      "1984",
+      "1995"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "medium",
+    "text": "Which of the following is not a color of mana in Magic: The Gathering?",
+    "choices": [
+      "Yellow",
+      "White",
+      "Green",
+      "Blue"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "medium",
+    "text": "In Alice in Wonderland, what is the name of Alice's kitten?",
+    "choices": [
+      "Dinah",
+      "Oscar",
+      "Heath",
+      "Smokey"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "medium",
+    "text": "What year was the Disney film \"A Goofy Movie\" released?",
+    "choices": [
+      "1995",
+      "1999",
+      "2001",
+      "1997"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "text": "In Bionicle, who was formerly a Av-Matoran and is now the Toa of Light?",
+    "choices": [
+      "Takua",
+      "Jaller",
+      "Vakama",
+      "Tahu"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "text": "What is Lilo's last name from Lilo and Stitch?",
+    "choices": [
+      "Pelekai",
+      "Anoaʻi",
+      "Kealoha",
+      "Kuʻulei"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "medium",
+    "text": "What year did \"Attack on Titan\" Season 2 begin airing?",
+    "choices": [
+      "2017",
+      "2018",
+      "2019",
+      "2020"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "medium",
+    "text": "Which song is not by TheFatRat?",
+    "choices": [
+      "Ascent",
+      "Monody",
+      "Windfall",
+      "Infinite Power!"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "medium",
+    "text": "What breed of dog is \"Scooby Doo\"?",
+    "choices": [
+      "Great Dane",
+      "Pit bull",
+      "Boxer",
+      "Doberman Pinscher"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "medium",
+    "text": "When was Nintendo's Virtual Boy released?",
+    "choices": [
+      "1995",
+      "1989",
+      "1997",
+      "1992"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "text": "What does a milliner make and sell?",
+    "choices": [
+      "Hats",
+      "Shoes",
+      "Belts",
+      "Shirts"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "What is the capital of Belarus?",
+    "choices": [
+      "Minsk",
+      "Warsaw",
+      "Kiev",
+      "Vilnius"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "medium",
+    "text": "What was Genghis Khan's real name?",
+    "choices": [
+      "Temüjin",
+      "Möngke",
+      "Ögedei",
+      "Temür"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "medium",
+    "text": "Who is the god of war in Polynesian mythology?",
+    "choices": [
+      "'Oro",
+      "Hina",
+      "Kohara",
+      "Māui"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "medium",
+    "text": "Who became Prime Minister of the United Kingdom in July 2016?",
+    "choices": [
+      "Theresa May",
+      "Boris Johnson",
+      "David Cameron",
+      "Tony Blair"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "What is the number of keys on a standard Windows Keyboard?",
+    "choices": [
+      "104",
+      "64",
+      "94",
+      "76"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "Who patented a steam engine that produced continuous rotary motion?",
+    "choices": [
+      "James Watt",
+      "Nikola Tesla",
+      "Albert Einstein",
+      "Alessandro Volta"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "text": "What type of function is x²+2x+1?",
+    "choices": [
+      "Quadratic",
+      "Rational",
+      "Linear",
+      "Exponential"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "In a game of snooker, what colour ball is worth 3 points?",
+    "choices": [
+      "Green",
+      "Yellow",
+      "Brown",
+      "Blue"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "text": "Which of these car models are produced by Lamborghini?",
+    "choices": [
+      "Aventador",
+      "Huayra",
+      "918",
+      "Chiron"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "medium",
+    "text": "The dish Fugu, is made from what family of fish?",
+    "choices": [
+      "Pufferfish",
+      "Bass",
+      "Salmon",
+      "Mackerel"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "medium",
+    "text": "Which artist's style was to use small different colored dots to create a picture?",
+    "choices": [
+      "Georges Seurat",
+      "Paul Cézanne",
+      "Vincent Van Gogh",
+      "Henri Rousseau"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "medium",
+    "text": "In the Board Game, Settlers of Catan, a die roll of what number causes the Robber to attack?",
+    "choices": [
+      "7",
+      "3",
+      "10",
+      "1"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "medium",
+    "text": "In Rudyard Kipling's \"The Jungle Book\", what type of snake was Kaa?",
+    "choices": [
+      "Python",
+      "Cobra",
+      "Anaconda",
+      "Viper"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "medium",
+    "text": "What is the name of Sid's dog in \"Toy Story\"?",
+    "choices": [
+      "Scud",
+      "Buster",
+      "Whiskers",
+      "Mr. Jones"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "text": "Which Batman sidekick is the son of Talia al Ghul?",
+    "choices": [
+      "Damian Wayne",
+      "Dick Grayson",
+      "Tim Drake",
+      "Jason Todd"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "text": "In Mulan (1998), who is the leader of the Huns?",
+    "choices": [
+      "Shan Yu",
+      "Chien-Po",
+      "Li Shang",
+      "Fa Zhou"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "medium",
+    "text": "In \"Black Lagoon\", what colour is Rock's tie?",
+    "choices": [
+      "Teal",
+      "Crimson",
+      "Dark Brown",
+      "Black"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "medium",
+    "text": "What's the most common time signature for rock songs?",
+    "choices": [
+      "4/4",
+      "1/2",
+      "8/12",
+      "2/4"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "medium",
+    "text": "Which of the following is not a piece from the 1950's musical West Side Story?",
+    "choices": [
+      "The Back Alley",
+      "Maria",
+      "Tonight",
+      "Mambo"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "medium",
+    "text": "On the NBC show Community what was Star Burns' real name?",
+    "choices": [
+      "Alex",
+      "Todd",
+      "Neal",
+      "Grimus"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "medium",
+    "text": "Which character is from \"Splatoon\"?",
+    "choices": [
+      "Marie",
+      "Cyrus",
+      "Palutena",
+      "Shulk"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "text": "When did the website \"Facebook\" launch?",
+    "choices": [
+      "2004",
+      "2005",
+      "2003",
+      "2006"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "text": "How many counties in the Republic of Ireland.",
+    "choices": [
+      "26",
+      "32",
+      "28",
+      "30"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "medium",
+    "text": "How many years did the Hundred Years' War last?",
+    "choices": [
+      "116",
+      "100",
+      "90",
+      "101"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "medium",
+    "text": "Hel was the daughter of which Norse Mythological figure?",
+    "choices": [
+      "Loki",
+      "Thor",
+      "Odin",
+      "Balder"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "medium",
+    "text": "The 2014 movie \"The Raid 2: Berandal\" was mainly filmed in which Asian country?",
+    "choices": [
+      "Indonesia",
+      "Thailand",
+      "Brunei",
+      "Malaysia"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "text": "What is the colour of unoxidized blood?",
+    "choices": [
+      "Red",
+      "Blue",
+      "Purple",
+      "Green"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "When did the online streaming service \"Mixer\" launch?",
+    "choices": [
+      "2016",
+      "2013",
+      "2009",
+      "2011"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "medium",
+    "text": "What is the most significant side venture the popular firearms company, Remington, has pursued?",
+    "choices": [
+      "Typewriters",
+      "Blenders",
+      "Ceiling Fans",
+      "Door Knobs"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "medium",
+    "text": "What is the alphanumeric representation of the imaginary number?",
+    "choices": [
+      "i",
+      "e",
+      "n",
+      "x"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "text": "What country hosted the 2014 Winter Olympics?",
+    "choices": [
+      "Russia",
+      "Canada",
+      "United States",
+      "Germany"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "text": "Which car manufacturer created the \"Aventador\"?",
+    "choices": [
+      "Lamborghini",
+      "Ferrari",
+      "Pagani",
+      "Bugatti"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "medium",
+    "text": "Which artist painted “The Treachery of Images,” a painting of a pipe with the description \"this is not a pipe\"?",
+    "choices": [
+      "Magritte",
+      "Matisse",
+      "Modigliani",
+      "Munch"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "medium",
+    "text": "Paul McCartney has always used his middle name. What is his real first name?",
+    "choices": [
+      "James",
+      "John",
+      "Jack",
+      "Justin"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "medium",
+    "text": "What type is \"Magic Drain\" in Yugioh! Trading Card Game?",
+    "choices": [
+      "Counter Trap",
+      "Normal Trap",
+      "Quick-Play Spell",
+      "Field Spell"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "medium",
+    "text": "Which of the following was the author of \"Username Evie\"?",
+    "choices": [
+      "Joe Sugg",
+      "Zoe Sugg",
+      "Joe Weller",
+      "Alfie Deyes"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "medium",
+    "text": "Who voiced Finn in Adventure Time?",
+    "choices": [
+      "Jeremy Shada",
+      "Nolan North",
+      "John DiMaggio",
+      "Tom Kenny"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "text": "In Marvel comics, which of the following is not one of the infinity stones?",
+    "choices": [
+      "Energy",
+      "Time",
+      "Power",
+      "Soul"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "text": "What year did the James Cameron film \"Titanic\" come out in theaters?",
+    "choices": [
+      "1997",
+      "1996",
+      "1998",
+      "1999"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "hard",
+    "text": "How many known living species of hyenas are there?",
+    "choices": [
+      "4",
+      "8",
+      "2",
+      "6"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "hard",
+    "text": "How tall is Tom Cruise?",
+    "choices": [
+      "5′ 7″",
+      "5′ 9″",
+      "5′ 4″",
+      "5′ 5″"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "hard",
+    "text": "What is Hermione Granger's middle name?",
+    "choices": [
+      "Jean",
+      "Jane",
+      "Emma",
+      "Jo"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "hard",
+    "text": "What was the name of Jonny's pet dog in The Adventures of Jonny Quest?",
+    "choices": [
+      "Bandit",
+      "Lucky",
+      "Rocky",
+      "Max"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "text": "When was the Garfield comic first published?",
+    "choices": [
+      "1978",
+      "1982",
+      "1973",
+      "1988"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "text": "What was Humphrey Bogart's middle name?",
+    "choices": [
+      "DeForest",
+      "DeWinter",
+      "Steven",
+      "Bryce"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "hard",
+    "text": "The \"To Love-Ru\" Manga was started in what year?",
+    "choices": [
+      "2006",
+      "2007",
+      "2004",
+      "2005"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "hard",
+    "text": "The key of sharps does the key of G# minor contain?",
+    "choices": [
+      "5",
+      "3",
+      "7",
+      "0"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "hard",
+    "text": "In Macbeth, the eyes of what animals were used in the Witches' cauldron?",
+    "choices": [
+      "Newts",
+      "Humans",
+      "Sharks",
+      "Squids"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "hard",
+    "text": "What's Dr. Doofenshmirtz first name?",
+    "choices": [
+      "Heinz",
+      "Hans",
+      "Hank",
+      "Heidi"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "hard",
+    "text": "When was Steam first released?",
+    "choices": [
+      "2003",
+      "2004",
+      "2011",
+      "2007"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "text": "What year was Queen Elizabeth II born?",
+    "choices": [
+      "1926",
+      "1923",
+      "1929",
+      "1930"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "text": "How many countries border Kyrgyzstan?",
+    "choices": [
+      "4",
+      "3",
+      "1",
+      "6"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "hard",
+    "text": "What age was King Henry V when he died?",
+    "choices": [
+      "35",
+      "62",
+      "87",
+      "73"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "hard",
+    "text": "Which Norse God has a horse named Sleipnir?",
+    "choices": [
+      "Odin",
+      "Thor",
+      "Frigg",
+      "Balder"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "hard",
+    "text": "Which nation joined NATO as its 29th member in 2017?",
+    "choices": [
+      "Montenegro",
+      "Estonia",
+      "Andorra",
+      "Iceland"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "Which of these is a stop codon in DNA?",
+    "choices": [
+      "TAA",
+      "ACT",
+      "ACA",
+      "GTA"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "What port does HTTP run on?",
+    "choices": [
+      "80",
+      "53",
+      "443",
+      "23"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "Which round does a WW2 M1 Garand fire?",
+    "choices": [
+      ".30-06",
+      ".308",
+      "7.62",
+      "7.62x51mm"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "Which year was the third Super Bowl held?",
+    "choices": [
+      "1969",
+      "1968",
+      "1971",
+      "1970"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "text": "What engine is in the Lexus SC400?",
+    "choices": [
+      "1UZ-FE",
+      "2JZ-GTE",
+      "7M-GTE",
+      "5M-GE"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "hard",
+    "text": "What type of creature is a Bonobo?",
+    "choices": [
+      "Ape",
+      "Lion",
+      "Parrot",
+      "Wildcat"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "hard",
+    "text": "What year did Albrecht Dürer create the painting \"The Young Hare\"?",
+    "choices": [
+      "1502",
+      "1702",
+      "1402",
+      "1602"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "hard",
+    "text": "Gabe Newell was born in which year?",
+    "choices": [
+      "1962",
+      "1970",
+      "1960",
+      "1972"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "hard",
+    "text": "What is the sum of all the tiles in a standard box of Scrabble?",
+    "choices": [
+      "187",
+      "207",
+      "197",
+      "177"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "hard",
+    "text": "What is Ron Weasley's middle name?",
+    "choices": [
+      "Bilius",
+      "Arthur",
+      "John",
+      "Dominic"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "hard",
+    "text": "In the \"Star Wars\" universe, what species is Grand Admiral Thrawn?",
+    "choices": [
+      "Chiss",
+      "Gungans",
+      "Pantorans",
+      "Twi'lek"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "text": "What year was the first San Diego Comic-Con?",
+    "choices": [
+      "1970",
+      "2000",
+      "1990",
+      "1985"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "text": "In the Friday The 13th series, what year did Jason drown in?",
+    "choices": [
+      "1957",
+      "1955",
+      "1953",
+      "1959"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "hard",
+    "text": "Which studio animated Afro Samurai?",
+    "choices": [
+      "Gonzo",
+      "Kyoto Animation",
+      "xebec",
+      "Production I.G"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "hard",
+    "text": "How many members are there in the idol group \"µ's\"?",
+    "choices": [
+      "9",
+      "48",
+      "6",
+      "3"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "hard",
+    "text": "In Star Trek, what is the name of Spock's father?",
+    "choices": [
+      "Sarek",
+      "Tuvok",
+      "T'Pal",
+      "Surak"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "hard",
+    "text": "When was the first \"Half-Life\" released?",
+    "choices": [
+      "1998",
+      "2004",
+      "1999",
+      "1997"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "text": "How many notes are there on a standard grand piano?",
+    "choices": [
+      "88",
+      "98",
+      "108",
+      "78"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "text": "The Hunua Ranges is located in...",
+    "choices": [
+      "New Zealand",
+      "Nepal",
+      "China",
+      "Mexico"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "hard",
+    "text": "What year was Canada founded in?",
+    "choices": [
+      "1867",
+      "1798",
+      "1859",
+      "1668"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "hard",
+    "text": "Who did Hippomenes defeat in a footrace?",
+    "choices": [
+      "Atalanta",
+      "Peleus",
+      "Theseus",
+      "Jason"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "What is the molecular formula of Ozone?",
+    "choices": [
+      "O3",
+      "C6H2O6",
+      "N2O",
+      "SO4"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "How many Hz does the video standard PAL support?",
+    "choices": [
+      "50",
+      "59",
+      "60",
+      "25"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "Who built the first laser?",
+    "choices": [
+      "Theodore Harold Maiman",
+      "Nikola Tesla",
+      "Jack Kilby",
+      "Edith Clarke"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "text": "The decimal number 31 in hexadecimal would be what?",
+    "choices": [
+      "1F",
+      "3D",
+      "2E",
+      "1B"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "What is “The Sport of Kings”?",
+    "choices": [
+      "Horse Racing",
+      "Chess",
+      "Jousting",
+      "Fencing"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "text": "Which one of these chassis codes are used by BMW 3-series?",
+    "choices": [
+      "E46",
+      "E39",
+      "E85",
+      "F10"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "hard",
+    "text": "Which species is a \"mountain chicken\"?",
+    "choices": [
+      "Frog",
+      "Chicken",
+      "Horse",
+      "Fly"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "hard",
+    "text": "Albrecht Dürer's birthplace and place of death were in...",
+    "choices": [
+      "Nürnberg",
+      "Augsburg",
+      "Bamberg",
+      "Berlin"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "hard",
+    "text": "Billy Herrington is from which US state?",
+    "choices": [
+      "New York",
+      "Arizona",
+      "California",
+      "Georgia"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "hard",
+    "text": "Which board game was first released on February 6th, 1935?",
+    "choices": [
+      "Monopoly",
+      "Risk",
+      "Clue",
+      "Candy Land"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "hard",
+    "text": "In the Beatrix Potter books, what type of animal is Tommy Brock?",
+    "choices": [
+      "Badger",
+      "Fox",
+      "Frog",
+      "Rabbit"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "text": "In what year did the first \"The Walking Dead\" comic come out?",
+    "choices": [
+      "2003",
+      "2001",
+      "2006",
+      "1999"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "text": "In what year was the first Indian movie submitted for an Oscar?",
+    "choices": [
+      "1957",
+      "1962",
+      "1938",
+      "1954"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "hard",
+    "text": "In what year did the manga \"Ping Pong\" begin serialization?",
+    "choices": [
+      "1996",
+      "2014",
+      "2010",
+      "2003"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "hard",
+    "text": "Where was Nicki Minaj born?",
+    "choices": [
+      "Trinidad and Tobago",
+      "Haiti",
+      "Saint Lucia",
+      "Grenada"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "hard",
+    "text": "In Les Misérables, who is Prison Code 24601?",
+    "choices": [
+      "Jean Valjean",
+      "Marius Pontmercy",
+      "Javert",
+      "Jean Claude Van Damme"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "hard",
+    "text": "What is the Klingon's afterlife called?",
+    "choices": [
+      "Sto-vo-kor",
+      "Valhalla",
+      "Karon'gahk",
+      "New Jersey"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "hard",
+    "text": "In the National Pokedex what number is Porygon-Z?",
+    "choices": [
+      "474",
+      "376",
+      "432",
+      "589"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "text": "Who founded the Khan Academy?",
+    "choices": [
+      "Sal Khan",
+      "Ben Khan",
+      "Kitt Khan",
+      "Adel Khan"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "text": "Which is not a country in Africa?",
+    "choices": [
+      "Guyana",
+      "Senegal",
+      "Liberia",
+      "Somalia"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "hard",
+    "text": "When did the French Revolution begin?",
+    "choices": [
+      "1789",
+      "1823",
+      "1756",
+      "1799"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "hard",
+    "text": "Who is the Egyptian god of reproduction and lettuce?",
+    "choices": [
+      "Min",
+      "Menu",
+      "Mut",
+      "Meret"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "How many protons are in an oxygen atom?",
+    "choices": [
+      "Eight",
+      "Four",
+      "Two",
+      "Six"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "Which data structure does FILO apply to?",
+    "choices": [
+      "Stack",
+      "Queue",
+      "Heap",
+      "Tree"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "Which of the following is the standard THX subwoofer crossover frequency?",
+    "choices": [
+      "80 Hz",
+      "70 Hz",
+      "90 Hz",
+      "100 Hz"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "text": "How many Millibars (mbar) to 1 Inch of Mercury (inHg)",
+    "choices": [
+      "33.9",
+      "30.0",
+      "27.4",
+      "10.6"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "In Canadian football, scoring a rouge is worth how many points?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "text": "What year did the Chevrolet LUV mini truck make its debut?",
+    "choices": [
+      "1972",
+      "1982",
+      "1975",
+      "1973"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "hard",
+    "text": "What is the collective noun for vultures?",
+    "choices": [
+      "Wake",
+      "Ambush",
+      "Building",
+      "Gaze"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "hard",
+    "text": "Which of these is not an additional variation of the color purple?",
+    "choices": [
+      "Kobicha",
+      "Byzantium",
+      "Pomp and Power",
+      "Palatinate"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "hard",
+    "text": "The eccentric natural philosopher Tycho Brahe kept what as a pet?",
+    "choices": [
+      "Moose",
+      "Dog",
+      "Bear",
+      "Goat"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "hard",
+    "text": "What do you declare in Rīchi Mahjong when you've drawn your winning tile?",
+    "choices": [
+      "Tsumo",
+      "Ron",
+      "Rīchi",
+      "Kan"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "hard",
+    "text": "In The Lies Of Locke Lamora, what does \"Lamora\" mean in Throne Therin?",
+    "choices": [
+      "Shadow",
+      "Thievery",
+      "Justice",
+      "Chaos"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "hard",
+    "text": "In the web-comic Homestuck, what is the name of the game the 4 kids play?",
+    "choices": [
+      "Sburb",
+      "Homesick",
+      "Husslie",
+      "Hiveswap"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "text": "In the \"Archie\" comics, who was Jughead's first girlfriend?",
+    "choices": [
+      "Joani",
+      "Ethel",
+      "Debbi",
+      "Margret"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "text": "In the 1976 film 'Taxi Driver', how many guns did Travis buy from the salesman?",
+    "choices": [
+      "4",
+      "2",
+      "6",
+      "1"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "hard",
+    "text": "Akatsuki's subclass in \"Log Horizon\" is what?",
+    "choices": [
+      "Tracker",
+      "Assassin",
+      "Scribe",
+      "Apprentice"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "hard",
+    "text": "Who had a 1981 hit with the song \"Japanese Boy\"?",
+    "choices": [
+      "Aneka",
+      "Toyah",
+      "Sandra",
+      "Madonna"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "hard",
+    "text": "Who serves as the speaker of the prologue in Shakespeare's Romeo and Juliet?",
+    "choices": [
+      "Chorus",
+      "Montague",
+      "Refrain",
+      "Capulet"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "hard",
+    "text": "Which race enjoys a glass of warm baghol in \"Star Trek\"?",
+    "choices": [
+      "Klingon",
+      "Vulcan",
+      "Human",
+      "Botha"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "hard",
+    "text": "In what year was the game \"Eliminator\" released?",
+    "choices": [
+      "1998",
+      "2000",
+      "1999",
+      "2001"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "text": "What year was the RoboSapien toy robot released?",
+    "choices": [
+      "2004",
+      "2000",
+      "2001",
+      "2006"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "text": "In which country is Tallinn located?",
+    "choices": [
+      "Estonia",
+      "Finland",
+      "Sweden",
+      "Poland"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "hard",
+    "text": "When did Spanish Peninsular War start?",
+    "choices": [
+      "1808",
+      "1806",
+      "1810",
+      "1809"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "hard",
+    "text": "Which of the following is NOT a god in Norse Mythology.",
+    "choices": [
+      "Jens",
+      "Loki",
+      "Tyr",
+      "Snotra"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "hard",
+    "text": "What year did the effort to deploy the Common Core State Standards (CCSS) in the US begin?",
+    "choices": [
+      "2009",
+      "2012",
+      "2006",
+      "1997"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "What is the same in Celsius and Fahrenheit?",
+    "choices": [
+      "-40",
+      "32",
+      "-39",
+      "-42"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "What internet protocol was documented in RFC 1459?",
+    "choices": [
+      "IRC",
+      "HTTP",
+      "HTTPS",
+      "FTP"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "Which of the following is used to measure blood pressure?",
+    "choices": [
+      "Sphygmomanometer",
+      "Barometer",
+      "Ruler",
+      "Haemoerythrometer"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "text": "What is the approximate value of mathematical constant e?",
+    "choices": [
+      "2.72",
+      "3.14",
+      "1.62",
+      "1.41"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "The Mazda 787B won the 24 Hours of Le Mans in what year?",
+    "choices": [
+      "1991",
+      "1990",
+      "2000",
+      "1987"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "text": "How much horsepower is produced by the SD40-2 Locomotive?",
+    "choices": [
+      "3,000",
+      "3,200",
+      "2,578",
+      "2,190"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "hard",
+    "text": "Unlike on most salamanders, this part of a newt is flat?",
+    "choices": [
+      "Tail",
+      "Head",
+      "Teeth",
+      "Feet"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "hard",
+    "text": "Painter Piet Mondrian (1872 - 1944) was a part of what movement?",
+    "choices": [
+      "Neoplasticism",
+      "Precisionism",
+      "Cubism",
+      "Impressionism"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "hard",
+    "text": "Who was Donald Trump's first wife?",
+    "choices": [
+      "Ivana Zelníčková",
+      "Melania Knauss",
+      "Marla Maples",
+      "Nancy Davis"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "hard",
+    "text": "In standard Monopoly, what's the rent if you land on Park Place with no houses?",
+    "choices": [
+      "$35",
+      "$30",
+      "$50",
+      "$45"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "hard",
+    "text": "In the Harry Potter universe, what is Cornelius Fudge's middle name?",
+    "choices": [
+      "Oswald",
+      "James",
+      "Harold",
+      "Christopher"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "hard",
+    "text": "What was Maggie Simpson's first canonical word, not including the Tracey Ullman shorts?",
+    "choices": [
+      "Daddy.",
+      "Sequel?",
+      "Ja!",
+      "Rusty!"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "text": "In the webcomic \"Ava's Demon\", what sin is \"Nevy Nervine\" based off of?",
+    "choices": [
+      "Envy",
+      "Sloth",
+      "Wrath",
+      "Lust"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "text": "In what year does Jurassic World open in the \"Jurassic Park\" universe?",
+    "choices": [
+      "2005",
+      "2007",
+      "2015",
+      "2020"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "hard",
+    "text": "Which animation studio animated \"To Love-Ru\"?",
+    "choices": [
+      "Xebec",
+      "Trigger",
+      "Sunrise",
+      "Kyoto Animation"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "hard",
+    "text": "What year did Dire Straits's Song \"Money for Nothing\" release?",
+    "choices": [
+      "1985",
+      "1973",
+      "1980",
+      "1991"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "hard",
+    "text": "After England, more Shakespeare plays are set in this present day country than in any other.",
+    "choices": [
+      "Italy",
+      "United States",
+      "Greece",
+      "France"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "hard",
+    "text": "Which country does the YouTuber \"SinowBeats\" originate from?",
+    "choices": [
+      "Scotland",
+      "England",
+      "Sweden",
+      "Germany"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "hard",
+    "text": "Which of these Pokémon cannot learn Surf?",
+    "choices": [
+      "Arbok",
+      "Linoone",
+      "Tauros",
+      "Nidoking"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "hard",
+    "text": "Nidhogg is a mythical creature from what mythology?",
+    "choices": [
+      "Norse",
+      "Egyptian",
+      "Greek",
+      "Hindu"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "hard",
+    "text": "Who was the longest-serving senator in US history, serving from 1959 to 2010?",
+    "choices": [
+      "Robert Byrd",
+      "Daniel Inouye",
+      "Strom Thurmond",
+      "Joe Biden"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "Which horizon in a soil profile consists of bedrock?",
+    "choices": [
+      "R",
+      "O",
+      "B",
+      "D"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "Which of the following cellular device companies is NOT headquartered in Asia?",
+    "choices": [
+      "Nokia",
+      "LG Electronics",
+      "Samsung",
+      "HTC"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "text": "How many zeptometres are inside one femtometre?",
+    "choices": [
+      "1,000,000",
+      "10",
+      "1,000,000,000",
+      "1000"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "Where was the Games of the XXII Olympiad held?",
+    "choices": [
+      "Moscow",
+      "Barcelona",
+      "Tokyo",
+      "Los Angeles"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "text": "Which Variable Valve Timing technology is used by BMW?",
+    "choices": [
+      "VANOS",
+      "VVT-iw",
+      "VVEL",
+      "MultiAir"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "hard",
+    "text": "Which of these animals is NOT a lizard?",
+    "choices": [
+      "Tuatara",
+      "Komodo Dragon",
+      "Gila Monster",
+      "Green Iguana"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "hard",
+    "text": "How many paint and pastel versions of \"The Scream\" is Norwegian painter Edvard Munch believed to have produced?",
+    "choices": [
+      "4",
+      "1",
+      "3",
+      "2"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "hard",
+    "text": "What was the religion of famous singer \"Freddie Mercury\"?",
+    "choices": [
+      "Zoroastrianism",
+      "Paganism",
+      "Ashurism",
+      "Judaism"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "hard",
+    "text": "On a standard Monopoly board, how much do you have to pay for Tennessee Ave?",
+    "choices": [
+      "$180",
+      "$200",
+      "$160",
+      "$220"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "hard",
+    "text": "Who wrote the novel \"Moby-Dick\"?",
+    "choices": [
+      "Herman Melville",
+      "William Golding",
+      "William Shakespeare",
+      "J. R. R. Tolkien"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "hard",
+    "text": "Which cartoon family lives in 31 Spooner Street, Quahog, Rhode Island USA?",
+    "choices": [
+      "The Griffins",
+      "The Simpsons",
+      "The Jetsons",
+      "The Hills"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "text": "When Batman trolls the online chat rooms, what alias does he use?",
+    "choices": [
+      "JonDoe297",
+      "iAmBatman",
+      "BWayne13",
+      "BW1129"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "text": "Which was the first of Alfred Hitchcock's movies to be filmed in colour?",
+    "choices": [
+      "Rope",
+      "Psycho",
+      "Vertigo",
+      "Rebecca"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "hard",
+    "text": "Which animation studio produced \"Log Horizon\"?",
+    "choices": [
+      "Satelite",
+      "Sunrise",
+      "Xebec",
+      "Production I.G"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "hard",
+    "text": "What year was Min Yoongi from South Korea boy band \"BTS\" born in?",
+    "choices": [
+      "1993",
+      "1992",
+      "1995",
+      "1994"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "hard",
+    "text": "Which actor has NOT portrayed Billy Flynn in the musical \"Chicago\"?",
+    "choices": [
+      "Christopher Walken",
+      "David Hasselhoff",
+      "Jerry Springer",
+      "Patrick Swayze"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "hard",
+    "text": "Which of these in the Star Trek series is NOT Klingon food?",
+    "choices": [
+      "Hors d'oeuvre",
+      "Racht",
+      "Gagh",
+      "Bloodwine"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "hard",
+    "text": "What is the homeworld of the Elites from Halo?",
+    "choices": [
+      "Sanghelios",
+      "Te",
+      "Doisac",
+      "Eayn"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "text": "Chartreuse is a color between yellow and what?",
+    "choices": [
+      "Green",
+      "Red",
+      "Black",
+      "Purple"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "text": "What year is on the flag of the US state Wisconsin?",
+    "choices": [
+      "1848",
+      "1634",
+      "1783",
+      "1901"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "hard",
+    "text": "The Battle of Hastings was fought in which year?",
+    "choices": [
+      "1066",
+      "911",
+      "1204",
+      "1420"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "hard",
+    "text": "In Greek Mythology, who was the daughter of King Minos?",
+    "choices": [
+      "Ariadne",
+      "Athena",
+      "Ariel",
+      "Alana"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "hard",
+    "text": "Which major bank's collapse was notable as one of the causes of the Financal Crisis of 2008?",
+    "choices": [
+      "Lehman Brothers",
+      "HSBC",
+      "Barclays",
+      "Lloyds"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "What is the molecular formula of Glucose?",
+    "choices": [
+      "C6H12O6",
+      "C2H4O2",
+      "K+",
+      "CH4"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "What major programming language does Unreal Engine 4 use?",
+    "choices": [
+      "C++",
+      "Assembly",
+      "C#",
+      "ECMAScript"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "text": "What is the derivative of Acceleration with respect to time?",
+    "choices": [
+      "Jerk",
+      "Shift",
+      "Bump",
+      "Slide"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "Who won the 1998 Daytona 500?",
+    "choices": [
+      "Dale Earnhardt",
+      "John Anderson",
+      "Jeff Gordon",
+      "Michael Walltrip"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "text": "Which Audi does not use Haldex based all wheel drive system?",
+    "choices": [
+      "Audi A8",
+      "Audi TT",
+      "Audi S3",
+      "Audi A3"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "hard",
+    "text": "What scientific family does the Aardwolf belong to?",
+    "choices": [
+      "Hyaenidae",
+      "Canidae",
+      "Felidae",
+      "Eupleridae"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "hard",
+    "text": "What French sculptor designed the Statue of Liberty?",
+    "choices": [
+      "Frédéric Auguste Bartholdi",
+      "Jean-Léon Gérôme",
+      "Auguste Rodin",
+      "Henri Matisse"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Celebrities",
+    "difficulty": "hard",
+    "text": "Which school in Surrey, England did Steve Backshall attend?",
+    "choices": [
+      "Collingwood College",
+      "Tomlinscote School",
+      "Kings International College",
+      "Lyndhurst School"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "hard",
+    "text": "Which of these cities is NOT featured in the Pandemic board game?",
+    "choices": [
+      "Berlin",
+      "Ho Chi Minh City",
+      "Lagos",
+      "Karachi"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "hard",
+    "text": "The novel \"Jane Eyre\" was written by what author?",
+    "choices": [
+      "Charlotte Brontë",
+      "Emily Brontë",
+      "Jane Austen",
+      "Louisa May Alcott"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "hard",
+    "text": "In \"Gravity Falls\", the character Bill Cipher remarks that \"the universe is what?\"",
+    "choices": [
+      "A hologram",
+      "An illusion",
+      "A simulation",
+      "Corrupting"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "text": "In the Marvel Universe, the planet of Svartalfheim is home to what race?",
+    "choices": [
+      "Dark Elves",
+      "Frost Giants",
+      "Kronans",
+      "Skrulls"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "text": "What was the wifi password given to Stephen Strange in Doctor Strange?",
+    "choices": [
+      "Shambala",
+      "Peace",
+      "Ancient",
+      "Chakra"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "hard",
+    "text": "In the Naruto manga, what is the last name of Tsunade?",
+    "choices": [
+      "Senju",
+      "Haruno",
+      "Uzumaki",
+      "Yamanaka"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "hard",
+    "text": "Who was not in the band \"The Smiths\"?",
+    "choices": [
+      "Martin Chambers",
+      "Morrissey",
+      "Andy Rourke",
+      "Mike Joyce"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "hard",
+    "text": "Who wrote the lyrics for Leonard Bernstein's 1957 Brodway musical West Side Story?",
+    "choices": [
+      "Stephen Sondheim",
+      "Himself",
+      "Oscar Hammerstein",
+      "Richard Rodgers"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "hard",
+    "text": "Who was the winner of \"Big Brother\" Season 10?",
+    "choices": [
+      "Dan Gheesling",
+      "Bryce Kranyik",
+      "Ryan Sutfin",
+      "Chris Mundorf"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "hard",
+    "text": "What programming language does the Source Engine use?",
+    "choices": [
+      "C++",
+      "Python",
+      "Java",
+      "Lua"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "text": "What is the romanized Arabic word for \"moon\"?",
+    "choices": [
+      "Qamar",
+      "Najma",
+      "Kawkab",
+      "Shams"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "text": "What is the Finnish word for \"Finland\"?",
+    "choices": [
+      "Suomi",
+      "Eesti",
+      "Magyarország",
+      "Sverige"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "hard",
+    "text": "Which day did World War I begin?",
+    "choices": [
+      "July 28",
+      "January 28",
+      "June 28",
+      "April 28"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "hard",
+    "text": "Talos, the mythical giant bronze man, was the protector of which island?",
+    "choices": [
+      "Crete",
+      "Sardinia",
+      "Sicily",
+      "Cyprus"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "hard",
+    "text": "\"Yes, America Can!\" was this United States politician's de facto campaign slogan in 2004.",
+    "choices": [
+      "George W. Bush",
+      "John Kerry",
+      "Barack Obama",
+      "Al Gore"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "Where is the Gluteus Maximus muscle located?",
+    "choices": [
+      "Butt",
+      "Arm",
+      "Head",
+      "Torso"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Technology",
+    "difficulty": "hard",
+    "text": "Which RAID array type is associated with data mirroring?",
+    "choices": [
+      "RAID 1",
+      "RAID 0",
+      "RAID 10",
+      "RAID 5"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": "hard",
+    "text": "Which of the following famous mathematicians died in a duel at the age of 20?",
+    "choices": [
+      "Galois",
+      "Abel",
+      "Euler",
+      "Gauss"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "At which race was the 2018 F1 Drivers Championship won?",
+    "choices": [
+      "Mexico",
+      "United States",
+      "Belgium",
+      "Abu Dhabi"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "text": "Which one of the following is NOT a sub-company of the Volkswagen Group?",
+    "choices": [
+      "Opel",
+      "Porsche",
+      "Bugatti",
+      "Bentley"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "hard",
+    "text": "What bird is born with claws on its wing digits?",
+    "choices": [
+      "Hoatzin",
+      "Cormorant",
+      "Cassowary",
+      "Secretary bird"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "hard",
+    "text": "The painting \"The Starry Night\" by Vincent van Gogh was part of which art movement?",
+    "choices": [
+      "Post-Impressionism",
+      "Romanticism",
+      "Neoclassical",
+      "Impressionism"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "hard",
+    "text": "The board game \"Ra\" was designed by which designer?",
+    "choices": [
+      "Reiner Knizia",
+      "Bruno Cathala",
+      "Uwe Rosenburg",
+      "Allison Kline"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "hard",
+    "text": "In Margaret Atwood's \"The Handmaid's Tale\", what is Offred's real name is implied to be?",
+    "choices": [
+      "June",
+      "August",
+      "April",
+      "May"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "hard",
+    "text": "Who played Stan's dog in the South Park episode \"Big Gay Al's Big Gay Boat Ride\"?",
+    "choices": [
+      "George Clooney",
+      "Jay Leno",
+      "Matt Stone",
+      "Robert Smith"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "text": "Better known by his nickname Logan, what is Wolverine's birth name?",
+    "choices": [
+      "James Howlett",
+      "Logan Wolf",
+      "Thomas Wilde",
+      "John Savage"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "text": "What is the species of the \"Predator\" in the 1987 movie \"Predator\"?",
+    "choices": [
+      "Yautja",
+      "Xenomorph",
+      "Praetorian",
+      "Phocrex"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "hard",
+    "text": "Medaka Kurokami from \"Medaka Box\" has what abnormality?",
+    "choices": [
+      "The End",
+      "Perfection",
+      "Sandbox",
+      "Fairness"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "hard",
+    "text": "Who wrote the song \"You Know You Like It\"?",
+    "choices": [
+      "AlunaGeorge",
+      "DJ Snake",
+      "Steve Aoki",
+      "Major Lazer"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "hard",
+    "text": "Which Shakespeare play features the stage direction \"Enter a messenger, with two heads and a hand\"?",
+    "choices": [
+      "Titus Andronicus",
+      "Othello",
+      "Macbeth",
+      "King Lear"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "hard",
+    "text": "What is the name of the pirate that sings the intro to \"Spongebob Squarepants\"?",
+    "choices": [
+      "Painty",
+      "Patchy",
+      "Lloyd",
+      "Larry"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Video games",
+    "difficulty": "hard",
+    "text": "How many total monsters appear in Monster Hunter Generations?",
+    "choices": [
+      "105",
+      "100",
+      "98",
+      "73"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "text": "Sciophobia is the fear of what?",
+    "choices": [
+      "Shadows",
+      "Eating",
+      "Bright lights",
+      "Transportation"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "text": "What country is not a part of Scandinavia?",
+    "choices": [
+      "Finland",
+      "Norway",
+      "Sweden",
+      "Denmark"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "History",
+    "difficulty": "hard",
+    "text": "When was Finland's 100th year of being independent?",
+    "choices": [
+      "2017",
+      "2016",
+      "2018",
+      "2015"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Mythology",
+    "difficulty": "hard",
+    "text": "What immense structure is referred to in Norse Mythology as the Yggdrasil.",
+    "choices": [
+      "Tree",
+      "Mountain",
+      "Temple",
+      "Castle"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Politics",
+    "difficulty": "hard",
+    "text": "Starting from 2000, China banned manufacturing and sales of all video game consoles. On which year was this ban lifted?",
+    "choices": [
+      "2015",
+      "2012",
+      "2008",
+      "2017"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "text": "What is the unit of electrical inductance?",
+    "choices": [
+      "Henry",
+      "Weber",
+      "Coulomb",
+      "Mho"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "text": "How many times did Martina Navratilova win the Wimbledon Singles Championship?",
+    "choices": [
+      "Nine",
+      "Ten",
+      "Seven",
+      "Eight"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "text": "Which of these is NOT a car model produced by Malaysian car manufacturer Proton?",
+    "choices": [
+      "Kelisa",
+      "Saga",
+      "Perdana",
+      "Inspira"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animals",
+    "difficulty": "hard",
+    "text": "What is the scientific name of the cheetah?",
+    "choices": [
+      "Acinonyx jubatus",
+      "Panthera onca",
+      "Lynx rufus",
+      "Felis catus"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Art",
+    "difficulty": "hard",
+    "text": "What was the major distinction between the English and French Gothic styles of architecture?",
+    "choices": [
+      "Fan vaulting",
+      "Pinnacles",
+      "Gargoyles",
+      "Hemispherical Domes"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Board games",
+    "difficulty": "hard",
+    "text": "What Magic: The Gathering card's flavor text is just 'Ribbit.'?",
+    "choices": [
+      "Turn to Frog",
+      "Spore Frog",
+      "Bloated Toad",
+      "Frogmite"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Books",
+    "difficulty": "hard",
+    "text": "Which fictional English county was the setting for Thomas Hardy's novels?",
+    "choices": [
+      "Wessex",
+      "Barsetshire",
+      "Fulchester",
+      "Ambridge"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Animation",
+    "difficulty": "hard",
+    "text": "Who voice acted the character Hiccup in the movie \"How to Train Your Dragon\"?",
+    "choices": [
+      "Jay Baruchel",
+      "Jack Brauchel",
+      "John Powell",
+      "Gerard Butler"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "text": "How old was Laurence Fishburne when Francis Ford Coppola cast him in Apocalypse Now (1979)?",
+    "choices": [
+      "14",
+      "16",
+      "18",
+      "20"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Anime & manga",
+    "difficulty": "hard",
+    "text": "Which animation studio animated \"Psycho Pass\"?",
+    "choices": [
+      "Production I.G",
+      "Kyoto Animation",
+      "Shaft",
+      "Trigger"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Music",
+    "difficulty": "hard",
+    "text": "What year was Huun Huur Tu's album Altai Sayan Tandy-Uula released?",
+    "choices": [
+      "2004",
+      "1993",
+      "2006",
+      "2010"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Theatre",
+    "difficulty": "hard",
+    "text": "Who played \"Charlie Price\" in the musical \"Kinky Boots\" on Broadway in New York from May 26th - Aug 6th 2017?",
+    "choices": [
+      "Brendon Urie",
+      "Ed Sheeren",
+      "Tom Cruise",
+      "Dallon Weekes"
+    ],
+    "correct_index": 0
+  },
+  {
+    "category": "Television",
+    "difficulty": "hard",
+    "text": "Which of these Nickelodeon game shows aired first?",
+    "choices": [
+      "Double Dare",
+      "Nick Arcade",
+      "Finders Keepers",
+      "Nickelodeon Guts"
+    ],
+    "correct_index": 0
+  }
+]

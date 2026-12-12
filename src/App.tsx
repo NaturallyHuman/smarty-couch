@@ -8,6 +8,7 @@ import { AmbientBackdrop } from "@/components/AmbientBackdrop";
 import Home from "./pages/Home";
 import RoundIntro from "./pages/RoundIntro";
 import TopicRound from "./pages/TopicRound";
+import TriviaCredits from "./pages/TriviaCredits";
 import Question from "./pages/Question";
 import Stats from "./pages/Stats";
 import HighScore from "./pages/HighScore";
@@ -36,6 +37,7 @@ const App = () => (
           <Route path="/" element={<Home />} />
           <Route path="/round-intro" element={<RoundIntro />} />
           <Route path="/topic" element={<TopicRound />} />
+          <Route path="/credits" element={<TriviaCredits />} />
           <Route path="/question" element={<Question />} />
           <Route path="/round-transition" element={<RoundTransition />} />
           <Route path="/turn-transition" element={<TurnTransition />} />

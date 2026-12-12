@@ -57,6 +57,9 @@ const Home = () => {
           >
             Pick a Topic
           </TVButton>
+          <TVButton variant="ghost" onClick={() => navigate('/credits')}>
+            Trivia sources
+          </TVButton>
         </div>
       </div>
     </div>

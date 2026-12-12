@@ -11,6 +11,8 @@
 # Question freshness
 - [x] Serve unseen bank questions first, record only questions actually shown, and bring back the longest-ago questions first once the bank is used up.
 - [x] Grow the bank from 100 to 200 questions per difficulty (600 total) and add Geography, Music and Technology categories.
+- [x] Import a filtered public trivia batch, skip existing questions, and retain source/license attribution.
+- [x] Verify expanded-bank gameplay and source credits (37 tests, imported-question scoring, remote navigation, and phone fit).
 
 # Fluid motion
 - [x] Add a moving starfield backdrop, eased screen changes, question and answer entrances, D-pad result and streak feedback, score count-up and staggered results.
