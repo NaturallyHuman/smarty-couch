@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { AnswerChoice } from '@/components/AnswerChoice';
 import { TimerBar } from '@/components/TimerBar';
-import { selectQuestions } from '@/utils/questionSelector';
+import { selectQuestions, markQuestionsSeen } from '@/utils/questionSelector';
 import { calculateScore } from '@/utils/scoring';
 import { Question as QuestionType, GameState } from '@/types/game';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
@@ -11,7 +11,7 @@ import { ArrowUp, ArrowDown, ArrowLeft, ArrowRight } from 'lucide-react';
 import { audioManager } from '@/utils/audioManager';
 import { ANSWER_REVEAL_MS, remainingReveal, canAcceptAnswer } from '@/utils/gameSession';
 
-const ROUND_TIME = 60; // seconds — the entire round is one 60s sprint
+const DEFAULT_ROUND_TIME = 60; // seconds — the entire round is one 60s sprint
 const QUESTION_POOL_SIZE = 30; // fetched up front so we never run out
 const FEEDBACK_DELAY = ANSWER_REVEAL_MS;
 
@@ -23,6 +23,7 @@ const Question = () => {
   const gameState = location.state?.gameState as GameState;
   const preloadedQuestions = location.state?.preloadedQuestions as QuestionType[] | undefined;
   const category = gameState?.category || 'All';
+  const ROUND_TIME = gameState?.roundSeconds ?? DEFAULT_ROUND_TIME;
 
   const [questions, setQuestions] = useState<QuestionType[]>([]);
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -112,6 +113,12 @@ const Question = () => {
       return;
     }
 
+    if (gameState.topic) {
+      // Topic rounds are written on the topic screen; without them there is nothing to play.
+      navigate('/topic', { state: { topic: gameState.topic, difficulty: gameState.topicDifficulty } });
+      return;
+    }
+
     const fetchQuestions = async () => {
       try {
         const selected = await selectQuestions(
@@ -192,10 +199,9 @@ const Question = () => {
 
     currentPlayer.endedOnWrong = lastWasWrongRef.current;
 
-    const usedIds = [
-      ...(gameState.usedQuestionIds || []),
-      ...questions.slice(0, currentIndexRef.current + 1).map((q) => q.id),
-    ];
+    const shownIds = questions.slice(0, currentIndexRef.current + 1).map((q) => q.id);
+    markQuestionsSeen(shownIds);
+    const usedIds = [...(gameState.usedQuestionIds || []), ...shownIds];
 
     let nextPlayer = gameState.currentPlayer;
     let nextRound = gameState.currentRound;
@@ -365,6 +371,7 @@ const Question = () => {
 
   const handleQuit = () => {
     roundEndedRef.current = true;
+    markQuestionsSeen(questions.slice(0, currentIndexRef.current + 1).map((q) => q.id));
     audioManager.stopTrack('question', 500);
     navigate('/');
   };

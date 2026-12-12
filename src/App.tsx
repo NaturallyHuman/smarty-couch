@@ -5,6 +5,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
 import RoundIntro from "./pages/RoundIntro";
+import TopicRound from "./pages/TopicRound";
 import Question from "./pages/Question";
 import Stats from "./pages/Stats";
 import HighScore from "./pages/HighScore";
@@ -24,6 +25,7 @@ const App = () => (
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/round-intro" element={<RoundIntro />} />
+          <Route path="/topic" element={<TopicRound />} />
           <Route path="/question" element={<Question />} />
           <Route path="/round-transition" element={<RoundTransition />} />
           <Route path="/turn-transition" element={<TurnTransition />} />

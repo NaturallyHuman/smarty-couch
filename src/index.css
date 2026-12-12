@@ -317,3 +317,33 @@ h1, h2, .final-number, .final-tier, .rank-name, .rank-lifetime-value { font-fami
     overflow: hidden;
   }
 }
+
+/* Topic round entry: fits the TV-safe stage at every supported size. */
+.topic-screen { display: flex; height: 100%; width: 100%; flex-direction: column; align-items: center; justify-content: center; gap: 1.25rem; padding: 3% 5%; text-align: center; }
+.topic-title { font-size: 2.25rem; font-weight: 700; line-height: 1.15; }
+.topic-hint { font-size: 1.25rem; }
+.topic-input { width: min(100%, 44rem); border-radius: 0.5rem; padding: 0.75rem 1.25rem; font-size: 1.75rem; text-align: center; }
+.topic-chips, .topic-row, .topic-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.5rem 0.75rem; }
+.topic-chips .topic-chip { border: 1px solid hsl(var(--border)); padding: 0.4rem 1rem; font-size: 1.125rem; font-weight: 500; }
+@media (max-width: 900px) {
+  .topic-screen { gap: 0.6rem; }
+  .topic-title { font-size: 1.5rem; }
+  .topic-hint { font-size: 1rem; }
+  .topic-input { padding: 0.4rem 0.75rem; font-size: 1.25rem; }
+  .topic-chips .topic-chip { padding: 0.25rem 0.6rem; font-size: 0.9rem; }
+  .topic-screen .tv-control:not(.topic-input):not(.topic-chip) { font-size: 1rem; padding: 0.4rem 0.75rem; }
+}
+@media (max-width: 500px) {
+  .topic-screen { gap: 0.3rem; padding: 2% 3%; }
+  .topic-title { font-size: 1rem; }
+  .topic-hint { font-size: 0.8rem; }
+  .topic-input { padding: 0.2rem 0.5rem; font-size: 1rem; }
+  .topic-chips { flex-wrap: nowrap; gap: 0.3rem; }
+  .topic-chips .topic-chip { padding: 0.15rem 0.4rem; font-size: 0.7rem; white-space: nowrap; }
+  .topic-chips .topic-chip:nth-child(n+4) { display: none; }
+  .topic-screen .tv-control:not(.topic-input):not(.topic-chip) { font-size: 0.8rem; line-height: 1.2; padding: 0.25rem 0.5rem; }
+  .home-screen h1 { font-size: 2rem; }
+  .home-screen p { margin-bottom: 0.75rem; font-size: 0.9rem; }
+  .home-screen .home-actions { gap: 0.4rem; }
+  .home-screen .home-actions button { font-size: 1rem; padding: 0.35rem 1rem; }
+}

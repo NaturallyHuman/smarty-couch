@@ -38,6 +38,10 @@ export interface GameState {
   currentStreak: number;
   currentMaxStreak: number;
   usedQuestionIds: string[];
+  // Topic rounds only
+  topic?: string;
+  topicDifficulty?: 'easy' | 'medium' | 'hard';
+  roundSeconds?: number;
 }
 
 export interface RoundResult {

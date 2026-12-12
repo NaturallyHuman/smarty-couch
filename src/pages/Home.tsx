@@ -11,13 +11,26 @@ const Home = () => {
     playButtonRef.current?.focus();
   }, []);
 
+  useEffect(() => {
+    const handleKey = (event: KeyboardEvent) => {
+      if (!['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'].includes(event.key)) return;
+      event.preventDefault();
+      const buttons = Array.from(document.querySelectorAll<HTMLButtonElement>('button'));
+      const index = buttons.indexOf(document.activeElement as HTMLButtonElement);
+      const step = ['ArrowLeft', 'ArrowUp'].includes(event.key) ? -1 : 1;
+      buttons[(index + step + buttons.length) % buttons.length]?.focus();
+    };
+    window.addEventListener('keydown', handleKey);
+    return () => window.removeEventListener('keydown', handleKey);
+  }, []);
+
   const handlePlay = () => {
     const gameState = createGame();
     navigate('/round-intro', { state: { gameState } });
   };
 
   return (
-    <div className="flex h-full w-full flex-col items-center justify-center px-[5%] py-[2%]">
+    <div className="home-screen flex h-full w-full flex-col items-center justify-center px-[5%] py-[2%]">
       <div className="text-center">
         <h1 className="mb-2 text-5xl font-bold tracking-tight">
           <span className="text-primary">
@@ -28,7 +41,7 @@ const Home = () => {
           Train your brain.
         </p>
 
-        <div className="flex flex-col items-center gap-5">
+        <div className="home-actions flex flex-col items-center gap-5">
           <TVButton
             ref={playButtonRef}
             size="large"
@@ -36,6 +49,13 @@ const Home = () => {
             className="min-w-[280px]"
           >
             Play
+          </TVButton>
+          <TVButton
+            variant="secondary"
+            onClick={() => navigate('/topic')}
+            className="min-w-[280px]"
+          >
+            Pick a Topic
           </TVButton>
         </div>
       </div>

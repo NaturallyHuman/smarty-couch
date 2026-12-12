@@ -1,19 +1,28 @@
 import { Question } from '@/types/game';
 import { supabase } from '@/integrations/supabase/client';
+import { orderByFreshness, rememberSeen, shuffled } from '@/utils/questionFreshness';
 
 const USED_QUESTIONS_KEY = 'trivia_used_question_ids';
+const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
-const getUsedQuestionIds = (): string[] => {
+const getSeenQuestionIds = (): string[] => {
   try {
-    const stored = localStorage.getItem(USED_QUESTIONS_KEY);
-    return stored ? JSON.parse(stored) : [];
+    const stored = JSON.parse(localStorage.getItem(USED_QUESTIONS_KEY) || '[]');
+    return Array.isArray(stored) ? stored.filter((id) => typeof id === 'string') : [];
   } catch {
     return [];
   }
 };
 
-const saveUsedQuestionIds = (ids: string[]) => {
-  localStorage.setItem(USED_QUESTIONS_KEY, JSON.stringify(ids));
+/** Record questions the player was actually shown, so they come back last. */
+export const markQuestionsSeen = (ids: string[]) => {
+  const bankIds = ids.filter((id) => UUID.test(id));
+  if (bankIds.length === 0) return;
+  try {
+    localStorage.setItem(USED_QUESTIONS_KEY, JSON.stringify(rememberSeen(getSeenQuestionIds(), bankIds)));
+  } catch (error) {
+    console.error('Could not save seen questions:', error);
+  }
 };
 
 const getDifficultyForRound = (round: number): string => {
@@ -22,85 +31,44 @@ const getDifficultyForRound = (round: number): string => {
   return 'hard';
 };
 
+// The `category` arg is ignored on purpose: every round mixes all categories.
 export const selectQuestions = async (
-  category: string,
+  _category: string,
   count: number = 10,
   round: number = 1,
   excludeIds: string[] = []
 ): Promise<Question[]> => {
   const difficulty = getDifficultyForRound(round);
-  const persistedUsedIds = getUsedQuestionIds();
-  const allExcluded = [...new Set([...excludeIds, ...persistedUsedIds])];
 
-  console.log('Fetching questions from DB:', { count, difficulty, excludedCount: allExcluded.length });
-
-  // Always pull from ALL categories for variety. The `category` arg is ignored
-  // intentionally so each round mixes Movies, Science, History, Sports, etc.
-  let query = supabase
+  const { data, error } = await supabase
     .from('questions')
     .select('*')
     .eq('difficulty', difficulty);
-
-  if (allExcluded.length > 0) {
-    query = query.not('id', 'in', `(${allExcluded.join(',')})`);
-  }
-
-  // Fetch a wider pool then shuffle client-side so we get a true mix of categories
-  const POOL_MULTIPLIER = 5;
-  let { data, error } = await query.limit(count * POOL_MULTIPLIER);
-
-  // If not enough questions, reset persisted used IDs and retry
-  if (!error && (!data || data.length < count)) {
-    console.log('Not enough unused questions, resetting pool');
-    saveUsedQuestionIds([]);
-
-    let retryQuery = supabase
-      .from('questions')
-      .select('*')
-      .eq('difficulty', difficulty);
-
-    if (excludeIds.length > 0) {
-      retryQuery = retryQuery.not('id', 'in', `(${excludeIds.join(',')})`);
-    }
-
-    const retryResult = await retryQuery.limit(count * POOL_MULTIPLIER);
-    data = retryResult.data;
-    error = retryResult.error;
-  }
 
   if (error) {
     console.error('Error fetching questions:', error);
     throw error;
   }
 
-  if (!data || data.length === 0) {
+  const inThisGame = new Set(excludeIds);
+  const pool = (data || []).filter((q) => !inThisGame.has(q.id));
+  if (pool.length === 0) {
     throw new Error('No questions available');
   }
 
-  // Shuffle question order
-  const shuffled = data.sort(() => Math.random() - 0.5).slice(0, count);
+  // Unseen questions first; once the bank runs dry, the longest-ago ones return first.
+  const picked = orderByFreshness(pool, getSeenQuestionIds()).slice(0, count);
 
-  // Save used IDs
-  const newUsedIds = [...persistedUsedIds, ...shuffled.map(q => q.id)];
-  saveUsedQuestionIds(newUsedIds);
-
-  // Map to Question type with randomized answer positions
-  const questions: Question[] = shuffled.map(q => {
+  return picked.map((q) => {
     const correctAnswer = q.choices[q.correct_index];
-    const indices = [0, 1, 2, 3].sort(() => Math.random() - 0.5);
-    const newChoices = indices.map(i => q.choices[i]);
-    const newCorrectIndex = newChoices.indexOf(correctAnswer);
-
+    const newChoices = shuffled(q.choices as string[]);
     return {
       id: q.id,
       category: q.category,
       difficulty: q.difficulty === 'easy' ? 1 : q.difficulty === 'medium' ? 2 : 3,
       text: q.text,
       choices: newChoices,
-      correctIndex: newCorrectIndex,
+      correctIndex: newChoices.indexOf(correctAnswer),
     };
   });
-
-  console.log(`Successfully fetched ${questions.length} questions`);
-  return questions;
 };

@@ -9,3 +9,6 @@
 - Install native launcher branding from CDN pointers during Android sync and patch the existing manifest idempotently; this preserves local Java/Gradle fixes and packages real PNG resources instead of pointer files.
 - Bundle font-package CSS locally and expose heading/body font roles through global tokens so native typography does not require a runtime CDN request.
 - Distinguish underlined progress-view controls from filled rank-track selectors, with a shared high-contrast focus outline, so remote focus and active selection remain separate states.
+- Order bank questions by a pure freshness rule (unseen first, then longest-ago seen) and record only questions actually shown; wiping the seen list on exhaustion caused immediate repeats.
+- Generate topic rounds in a backend function through the AI Gateway SDK, validate the round on both sides, and play it through the regular question screen via optional game-state fields; keys never reach the browser and scoring stays in one place.
+- Keep topic-round rules (question count, clock, per-topic asked history) in a pure utility free of backend imports so they stay unit-testable.

@@ -81,7 +81,7 @@ const GameOver = () => {
       </>}
       {!saved && <div role="alert" className="save-notice text-warning">This result could not be saved. <TVButton variant="secondary" onClick={() => setSaved(saveLifetimeStats(stats))}>Retry Save</TVButton></div>}
       <div className="final-actions">
-        <TVButton ref={playAgainRef} size="large" onClick={() => navigate('/round-intro', { state: { gameState: createGame() } })}>Play Again</TVButton>
+        <TVButton ref={playAgainRef} size="large" onClick={() => gameState?.topic ? navigate('/topic', { state: { topic: gameState.topic, difficulty: gameState.topicDifficulty } }) : navigate('/round-intro', { state: { gameState: createGame() } })}>Play Again</TVButton>
         <TVButton variant="secondary" onClick={() => setView(view === 'final' ? 'scores' : 'final')}>{view === 'final' ? 'Progress' : 'Final Score'}</TVButton>
         <TVButton variant="secondary" size="large" onClick={() => navigate('/')}>Home</TVButton>
       </div>

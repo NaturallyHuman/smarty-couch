@@ -4,7 +4,13 @@
 - [x] Verify the completed-game flow, persistence, and TV layout.
 
 # AI topic trivia
-- [ ] Add topic entry, balanced multiple-choice generation, answer review, and topic-game playback. Blocked: AI Gateway is enabled and its SDK installed, but this sandbox has no managed server credential; workspace model discovery and required model-type generation fail before inference. Restore managed AI Gateway access before implementing calls; never put a private key in browser code.
+- [x] Add topic and difficulty entry, a generated ten-question round, and topic-round playback with replay on the same topic.
+- [x] Avoid repeating questions already asked on a topic.
+- [x] Verify a real generated round, scoring, replay and TV/phone layout.
+
+# Question freshness
+- [x] Serve unseen bank questions first, record only questions actually shown, and bring back the longest-ago questions first once the bank is used up.
+- [ ] Grow the reviewed bank beyond 100 questions per difficulty so regular games stay repeat-free for longer. Blocked: needs the user's choice on how new bank questions are written and reviewed.
 
 # Gameplay animation
 - [x] Add answer-selection reactions, correct-answer motion, and shared round-completion celebrations.
