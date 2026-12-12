@@ -15,3 +15,4 @@
 - Render ambient motion as one fixed, pointer-transparent backdrop behind the stage and restart screen entrances by route key; decorative layers must stay outside the TV-safe stage's layout.
 - Import public trivia through standalone data writes with normalized-text duplicate checks; preserve source/license provenance privately and show attribution in the app without exposing the full bank.
 - Keep source credits reachable as a focusable scroll region in the remote-navigation order so all attribution remains readable on small screens.
+- Restore focus when topic-round status changes and handle pause-menu arrows inside the dialog so D-pad navigation never falls through to gameplay.

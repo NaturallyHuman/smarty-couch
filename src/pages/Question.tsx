@@ -537,7 +537,15 @@ const Question = () => {
       </div>
 
       <Dialog open={showPauseDialog} onOpenChange={(open) => { if (!open) handleResume(); }}>
-        <DialogContent className="bg-card sm:max-w-md">
+        <DialogContent className="bg-card sm:max-w-md" onKeyDown={(event) => {
+          if (!['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+          event.preventDefault();
+          event.stopPropagation();
+          const buttons = Array.from(event.currentTarget.querySelectorAll<HTMLButtonElement>('button:not(:disabled)'));
+          const index = buttons.indexOf(document.activeElement as HTMLButtonElement);
+          const step = ['ArrowUp', 'ArrowLeft'].includes(event.key) ? -1 : 1;
+          buttons[(index + step + buttons.length) % buttons.length]?.focus();
+        }}>
           <DialogTitle className="text-3xl">Game Paused</DialogTitle>
           <DialogDescription className="text-xl text-muted-foreground">
             What would you like to do?

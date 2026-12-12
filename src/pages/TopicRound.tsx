@@ -32,17 +32,19 @@ const TopicRound = () => {
   const inputRef = useRef<HTMLInputElement>(null);
   const startRef = useRef<HTMLButtonElement>(null);
   const retryRef = useRef<HTMLButtonElement>(null);
+  const cancelRef = useRef<HTMLButtonElement>(null);
   const requestRef = useRef(0);
   const ready = isValidTopic(topic);
 
   useEffect(() => {
-    // A prefilled topic (replay) is one press away from a fresh round.
-    if (location.state?.topic) startRef.current?.focus();
-    else inputRef.current?.focus();
     return () => { requestRef.current += 1; };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
-  useEffect(() => { if (status === 'failed') retryRef.current?.focus(); }, [status]);
+  useEffect(() => {
+    if (status === 'writing') cancelRef.current?.focus();
+    else if (status === 'failed') retryRef.current?.focus();
+    else if (location.state?.topic) startRef.current?.focus();
+    else inputRef.current?.focus();
+  }, [status, location.state?.topic]);
 
   const start = async () => {
     const cleaned = cleanTopic(topic);
@@ -110,7 +112,7 @@ const TopicRound = () => {
         <div className="writing-dots" aria-hidden="true"><span /><span /><span /></div>
         <p className="topic-hint text-muted-foreground">This can take up to a minute.</p>
         <div className="topic-actions">
-          <TVButton variant="secondary" onClick={backToForm}>Cancel</TVButton>
+          <TVButton ref={cancelRef} variant="secondary" onClick={backToForm}>Cancel</TVButton>
         </div>
       </div>
     );

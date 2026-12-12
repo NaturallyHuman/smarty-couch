@@ -1,3 +1,9 @@
+# QA
+- [x] Test topic completion, scoring, ranks, history, and replay (4,950-point topic run; two shortened bank games verify previous scores and three difficulty levels).
+- [x] Test pause/quit, loading failures, retry, cancellation, direct-link recovery, and failed-score save retry.
+- [x] Check desktop, TV-sized browser, phone, reduced motion, and published home/credits; verify real bank play and a deployed ten-question AI round.
+- [x] Fix topic loading/cancellation focus and pause-menu remote navigation; rerun browser checks, 42 regression tests, and clean build checks.
+
 # Release preflight
 - [x] Resolve the three import review findings and verify live question cleanup (1,155 questions; older question IDs preserved).
 - [x] Run automated checks and desktop, TV, and phone smoke checks (42 tests, clean build, changed-screen lint, real question scoring and remote credits scrolling).
