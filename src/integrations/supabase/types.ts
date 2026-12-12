@@ -24,6 +24,7 @@ export type Database = {
           id: string
           text: string
         }
+        ComputedFields: never
         Insert: {
           category: string
           choices: string[]
